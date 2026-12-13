@@ -1,4 +1,4 @@
-const CACHE='kuchnja-v1003';
+const CACHE='kuchnja-v1004';
 const FILES=["./", "./index.html", "./app.js", "./recipes.js", "./manifest.webmanifest", "./assets/chef-cutout.webp", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/photos/brukselka.webp", "./assets/photos/jajecznica.webp", "./assets/photos/kaszanka.webp", "./assets/photos/krewetki.webp", "./assets/photos/mini-placuszki.webp", "./assets/photos/nalesniki-waniliowe.webp", "./assets/photos/pajda-roksi.webp", "./assets/photos/pasta.webp", "./assets/photos/placki-bananowe.webp", "./assets/photos/placki-chips.webp", "./assets/photos/qurrito.webp", "./assets/photos/roladki.webp", "./assets/photos/sajgonki.webp", "./assets/photos/swojska-pajda.webp", "./assets/photos/wykwintne-nalesniki.webp"];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
