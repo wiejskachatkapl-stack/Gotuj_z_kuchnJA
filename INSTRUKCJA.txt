@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1001 | Partia 1: 15 przepisów
+Wersja 1002 | Partia 1: 15 przepisów
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -22,11 +22,12 @@ Import zastępuje dane lokalne po potwierdzeniu.
 STRUKTURA
 recipes.js – lista przepisów w osobnych rekordach (źródło dla kolejnych partii)
 assets/photos – kadry potraw do aplikacji
-assets/cards – karty źródłowe z książki
-assets/cover.webp – wykadrowane zdjęcie okładki autora
+assets/chef-cutout.webp – postać autora na przezroczystym tle
 index.html, style.css, app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
 Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
+
+Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.

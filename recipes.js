@@ -23,8 +23,7 @@ window.RECIPES = [
     "tip": "Słonina jest już słona, dlatego jajecznicę doprawiaj ostrożnie.",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/jajecznica.webp",
-    "card": "assets/cards/jajecznica.webp"
+    "image": "assets/photos/jajecznica.webp"
   },
   {
     "id": "pajda-roksi",
@@ -50,8 +49,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "Z przepisu Roksi",
-    "image": "assets/photos/pajda-roksi.webp",
-    "card": "assets/cards/pajda-roksi.webp"
+    "image": "assets/photos/pajda-roksi.webp"
   },
   {
     "id": "kaszanka",
@@ -79,8 +77,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/kaszanka.webp",
-    "card": "assets/cards/kaszanka.webp"
+    "image": "assets/photos/kaszanka.webp"
   },
   {
     "id": "swojska-pajda",
@@ -111,8 +108,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/swojska-pajda.webp",
-    "card": "assets/cards/swojska-pajda.webp"
+    "image": "assets/photos/swojska-pajda.webp"
   },
   {
     "id": "wykwintne-nalesniki",
@@ -140,8 +136,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/wykwintne-nalesniki.webp",
-    "card": "assets/cards/wykwintne-nalesniki.webp"
+    "image": "assets/photos/wykwintne-nalesniki.webp"
   },
   {
     "id": "brukselka",
@@ -169,8 +164,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "Podawać z posiekaną natką pietruszki.",
     "credit": "",
-    "image": "assets/photos/brukselka.webp",
-    "card": "assets/cards/brukselka.webp"
+    "image": "assets/photos/brukselka.webp"
   },
   {
     "id": "krewetki",
@@ -207,7 +201,6 @@ window.RECIPES = [
     "serving": "",
     "credit": "",
     "image": "assets/photos/krewetki.webp",
-    "card": "assets/cards/krewetki.webp",
     "difficulty": "łatwy"
   },
   {
@@ -237,8 +230,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/nalesniki-waniliowe.webp",
-    "card": "assets/cards/nalesniki-waniliowe.webp"
+    "image": "assets/photos/nalesniki-waniliowe.webp"
   },
   {
     "id": "pasta",
@@ -264,8 +256,7 @@ window.RECIPES = [
     "tip": "Pasta świetnie smakuje na pieczywie, krakersach lub jako farsz do jajek.",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/pasta.webp",
-    "card": "assets/cards/pasta.webp"
+    "image": "assets/photos/pasta.webp"
   },
   {
     "id": "placki-bananowe",
@@ -294,8 +285,7 @@ window.RECIPES = [
     "tip": "Do masy możesz dodać szczyptę cynamonu lub wanilii, aby placki były jeszcze bardziej aromatyczne.",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/placki-bananowe.webp",
-    "card": "assets/cards/placki-bananowe.webp"
+    "image": "assets/photos/placki-bananowe.webp"
   },
   {
     "id": "placki-chips",
@@ -328,8 +318,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/placki-chips.webp",
-    "card": "assets/cards/placki-chips.webp"
+    "image": "assets/photos/placki-chips.webp"
   },
   {
     "id": "mini-placuszki",
@@ -358,8 +347,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "Usmażone placuszki smarujemy serkiem śmietankowym, układamy wodorosty wakame, plasterki jalapeño i rukolę.",
     "credit": "",
-    "image": "assets/photos/mini-placuszki.webp",
-    "card": "assets/cards/mini-placuszki.webp"
+    "image": "assets/photos/mini-placuszki.webp"
   },
   {
     "id": "qurrito",
@@ -387,8 +375,7 @@ window.RECIPES = [
     "tip": "Qurrito możesz wzbogacić o ulubione dodatki, np. paprykę, cebulę lub sos czosnkowy.",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/qurrito.webp",
-    "card": "assets/cards/qurrito.webp"
+    "image": "assets/photos/qurrito.webp"
   },
   {
     "id": "roladki",
@@ -413,8 +400,7 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/roladki.webp",
-    "card": "assets/cards/roladki.webp"
+    "image": "assets/photos/roladki.webp"
   },
   {
     "id": "sajgonki",
@@ -447,7 +433,6 @@ window.RECIPES = [
     "tip": "",
     "serving": "",
     "credit": "",
-    "image": "assets/photos/sajgonki.webp",
-    "card": "assets/cards/sajgonki.webp"
+    "image": "assets/photos/sajgonki.webp"
   }
 ];
