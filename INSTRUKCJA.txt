@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1002 | Partia 1: 15 przepisów
+Wersja 1003 | Partia 1: 15 przepisów
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -23,7 +23,7 @@ STRUKTURA
 recipes.js – lista przepisów w osobnych rekordach (źródło dla kolejnych partii)
 assets/photos – kadry potraw do aplikacji
 assets/chef-cutout.webp – postać autora na przezroczystym tle
-index.html, style.css, app.js – interfejs i funkcje
+index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
@@ -31,3 +31,6 @@ Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i pla
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
+
+AKTUALIZACJA v1003
+Wgraj całą paczkę nad poprzednią wersję. Otwórz aplikację z internetem i odczekaj chwilę, aby PWA pobrała nową wersję. Zamknij i otwórz ponownie. Nie usuwaj danych aplikacji – stare ulubione i notatki pozostają zapisane.

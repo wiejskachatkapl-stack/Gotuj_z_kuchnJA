@@ -1,5 +1,27 @@
-const CACHE='kuchnja-v1002';
-const FILES=["./", "./index.html", "./style.css", "./app.js", "./recipes.js", "./manifest.webmanifest", "./assets/chef-cutout.webp", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/photos/brukselka.webp", "./assets/photos/jajecznica.webp", "./assets/photos/kaszanka.webp", "./assets/photos/krewetki.webp", "./assets/photos/mini-placuszki.webp", "./assets/photos/nalesniki-waniliowe.webp", "./assets/photos/pajda-roksi.webp", "./assets/photos/pasta.webp", "./assets/photos/placki-bananowe.webp", "./assets/photos/placki-chips.webp", "./assets/photos/qurrito.webp", "./assets/photos/roladki.webp", "./assets/photos/sajgonki.webp", "./assets/photos/swojska-pajda.webp", "./assets/photos/wykwintne-nalesniki.webp"];
-self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('kuchnja-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).catch(()=>e.request.mode==='navigate'?caches.match('./index.html'):Response.error())))});
+const CACHE='kuchnja-v1003';
+const FILES=["./", "./index.html", "./app.js", "./recipes.js", "./manifest.webmanifest", "./assets/chef-cutout.webp", "./assets/icon-192.png", "./assets/icon-512.png", "./assets/photos/brukselka.webp", "./assets/photos/jajecznica.webp", "./assets/photos/kaszanka.webp", "./assets/photos/krewetki.webp", "./assets/photos/mini-placuszki.webp", "./assets/photos/nalesniki-waniliowe.webp", "./assets/photos/pajda-roksi.webp", "./assets/photos/pasta.webp", "./assets/photos/placki-bananowe.webp", "./assets/photos/placki-chips.webp", "./assets/photos/qurrito.webp", "./assets/photos/roladki.webp", "./assets/photos/sajgonki.webp", "./assets/photos/swojska-pajda.webp", "./assets/photos/wykwintne-nalesniki.webp"];
+self.addEventListener('install',event=>event.waitUntil((async()=>{
+  const cache=await caches.open(CACHE);
+  await cache.addAll(FILES.map(url=>new Request(url,{cache:'reload'})));
+  await self.skipWaiting();
+})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+  await Promise.all((await caches.keys()).filter(key=>key.startsWith('kuchnja-')&&key!==CACHE).map(key=>caches.delete(key)));
+  await self.clients.claim();
+})()));
+self.addEventListener('fetch',event=>{
+  const request=event.request;
+  if(request.method!=='GET'||new URL(request.url).origin!==self.location.origin)return;
+  // A page and its external resources are served from the same versioned cache.
+  // Never combine stylesheets from another application version.
+  event.respondWith((async()=>{
+    const cache=await caches.open(CACHE);
+    if(request.mode==='navigate'){
+      // Prefer the installed page: one coherent, offline-capable version.
+      // An updated worker precaches a fresh page before taking control.
+      return await cache.match('./index.html')||await fetch(request);
+    }
+    const cached=await cache.match(request);
+    return cached||await fetch(request);
+  })());
+});
