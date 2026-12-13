@@ -1,0 +1,32 @@
+GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
+Wersja 1001 | Partia 1: 15 przepisów
+
+URUCHOMIENIE NA KOMPUTERZE
+1. Rozpakuj cały ZIP do osobnego folderu.
+2. Otwórz index.html w przeglądarce. Nie otwieraj bezpośrednio z archiwum.
+3. Nie przenoś samego index.html – potrzebuje pozostałych plików i folderu assets.
+
+PUBLIKACJA WEB / GITHUB PAGES
+1. Utwórz osobne repozytorium (np. Gotuj_z_kuchnJA), niezależne od Kuchni azjatyckiej.
+2. Wgraj wszystkie pliki i folder assets z archiwum do katalogu głównego repozytorium.
+3. W Settings > Pages wybierz publikację z gałęzi main, katalog / (root).
+4. Otwórz adres opublikowanej strony. Na Androidzie użyj menu przeglądarki „Zainstaluj aplikację” lub „Dodaj do ekranu głównego”. Na iPhonie otwórz stronę w Safari i skorzystaj z menu udostępniania, aby dodać ją do ekranu początkowego.
+5. PWA z service workerem wymaga HTTPS (lub localhost); po pierwszym pełnym załadowaniu i zapisaniu zasobów może działać bez internetu.
+
+DANE
+Ulubione, składniki odhaczone, kroki, lista zakupów i notatki są zapisywane lokalnie w przeglądarce. Nie są synchronizowane między urządzeniami.
+Funkcja kopii danych jest w panelu bocznym oraz na dole strony.
+Zrób eksport JSON przed czyszczeniem danych przeglądarki.
+Import zastępuje dane lokalne po potwierdzeniu.
+
+STRUKTURA
+recipes.js – lista przepisów w osobnych rekordach (źródło dla kolejnych partii)
+assets/photos – kadry potraw do aplikacji
+assets/cards – karty źródłowe z książki
+assets/cover.webp – wykadrowane zdjęcie okładki autora
+index.html, style.css, app.js – interfejs i funkcje
+manifest.webmanifest, sw.js – PWA
+
+KATEGORIE
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski.
+Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
