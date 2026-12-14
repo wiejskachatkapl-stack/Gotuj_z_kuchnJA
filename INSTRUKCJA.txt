@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1005 | 26 przepisów
+Wersja 1006 | 44 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -46,3 +46,17 @@ https://ask.fsis.usda.gov/article/Do-you-need-a-thermometer-when-smoking-meat
 https://ask.fsis.usda.gov/article/How-long-after-smoking-meat-should-it-be-refrigerated
 https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
 https://www.fda.gov/media/184685/download
+
+
+AKTUALIZACJA v1006 (z v1005)
+Paczka aktualizacji zawiera jedynie pliki zmienione i nowe zdjęcia. Rozpakuj ją do katalogu głównego istniejącej aplikacji v1005, potwierdzając nadpisanie plików. Nie usuwaj pozostałych plików ani folderów. W repozytorium GitHub wgraj pliki razem z ich ścieżkami. Otwórz stronę z internetem, odczekaj, zamknij i otwórz ponownie.
+Dodano 18 przepisów (łącznie 44), w tym 8 w kategorii Wigilia i 1 Wielkanoc.
+W przepisach mięsnych skorygowano obróbkę, przechowywanie i dawkowanie peklosoli; karkówka ze słoika jest wariantem chłodzonym (nie konserwą), a schab dojrzewający wariantem pieczonym (brak zweryfikowanej technologii dojrzewania). Zdjęcia pozostają kadrami z plansz źródłowych.
+Źródła dodatkowych wskazówek bezpieczeństwa:
+https://www.cdc.gov/botulism/prevention/home-canned-foods.html
+https://www.cdc.gov/trichinellosis/prevention/index.html
+https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
+https://www.gov.pl/web/rolnictwo/badanie-na-obecnosc-wlosni-miesa-przeznaczonego-na-uzytek-wlasny--bezplatne
+USDA FSIS – wytyczne dla produktów dojrzewających: FSIS-GD-2023-0002.
+Kolejne wydania: przekazujemy wyłącznie paczki aktualizacyjne zawierające zmienione lub nowe pliki, nie powielamy całej aplikacji.
