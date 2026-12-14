@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1014 | 103 przepisy
+Wersja 1015 | 103 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski, Air Fryer, Lidlomix.
+Kategorie: Pieczywo, Ciasta i desery, Śniadania, Drugie dania, Zupy, Kolacja, Przystawki, PRL, Air Fryer, Lidlomix, Wigilia, Wielkanoc. Każdy przepis może należeć do kilku kategorii. Liczniki kategorii obejmują wszystkie przypisane karty; wyszukiwarka i ulubione pokazują pojedyncze rekordy.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -97,3 +97,7 @@ Najpierw zaznacz wybrane składniki, następnie naciśnij Dodaj do listy zakupó
 
 AKTUALIZACJA v1014 (z v1013)
 Rozpakuj paczkę do katalogu głównego działającej aplikacji v1013, nadpisz pliki i zachowaj wszystkie pozostałe. Dodano 9 standardowych kart przepisów (103 przepisy, 17 kategorii): 7 w Air Fryer, 2 w nowej kategorii Lidlomix. Miniatury wycięto z dostarczonych plansz. Zachowano ustawienia urządzeń, czasy oraz ostrzeżenia z plansz. Mirin i pieprz ze skrzydełek zapisano w łącznych ilościach, dodano olej do podsmażenia cebuli w kotletach mielonych. Liczby porcji nie zgadywano, jeśli brakowało jej na planszy. Wygląd, zapisane dane, lista zakupów i standardowy tryb przygotowania bez zmian. Nie wprowadzono osobnych prototypów gotowania krok po kroku.
+
+
+AKTUALIZACJA v1015 (z v1014)
+Rozpakuj paczkę aktualizacji do katalogu głównego działającej aplikacji v1014 i nadpisz pliki. Zachowaj pozostałe pliki. Wszystkie 103 przepisy przypisano indywidualnie do 12 kategorii (wielokrotne przypisania do pasujących działów, bez kopiowania kart). PRL, Air Fryer, Lidlomix, Wigilia i Wielkanoc występują równolegle z kategoriami typu potrawy i pory posiłku. W widoku przepisu widoczne są wszystkie przypisane kategorie. Liczniki, filtry, wyszukiwanie, ulubione i propozycja pory dnia korzystają z nowych przypisań. Dotychczasowe identyfikatory, treść, zdjęcia, notatki i dane zakupów bez zmian. Siatka kategorii ma 4 kolumny na komputerze i 3 na telefonie.

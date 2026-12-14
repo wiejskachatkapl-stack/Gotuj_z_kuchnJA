@@ -2,7 +2,10 @@ window.RECIPES = [
   {
     "id": "jajecznica",
     "title": "Jajecznica na wędzonej słoninie ze szczypiorkiem",
-    "category": "Śniadania",
+    "categories": [
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "2 porcje",
     "time": "",
     "description": "Sycące, aromatyczne śniadanie w tradycyjnym stylu.",
@@ -28,7 +31,10 @@ window.RECIPES = [
   {
     "id": "pajda-roksi",
     "title": "Pajda chleba z jajkiem sadzonym",
-    "category": "Śniadania",
+    "categories": [
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "2 porcje",
     "time": "ok. 10 min",
     "description": "",
@@ -54,7 +60,10 @@ window.RECIPES = [
   {
     "id": "kaszanka",
     "title": "Kaszanka z boczkiem, cebulką i jabłkiem z patelni",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "2 porcje",
     "time": "ok. 30 min",
     "description": "Proste, sycące i bardzo smaczne danie!",
@@ -82,7 +91,10 @@ window.RECIPES = [
   {
     "id": "swojska-pajda",
     "title": "Swojska Pajda",
-    "category": "Kanapki i pasty",
+    "categories": [
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Trochę swojskiego szaleństwa – prosta, a bardzo pyszna!",
@@ -113,7 +125,11 @@ window.RECIPES = [
   {
     "id": "wykwintne-nalesniki",
     "title": "Wykwintne naleśniki keto",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Śniadania",
+      "Kolacja",
+      "Drugie dania"
+    ],
     "portion": "2 porcje",
     "time": "ok. 15 min",
     "description": "Pyszne naleśniki w wytrawnej odsłonie!",
@@ -141,7 +157,10 @@ window.RECIPES = [
   {
     "id": "brukselka",
     "title": "Bruksela z boczkiem i kiełbasą",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Aromatyczne, sycące danie z brukselki, wędzonego boczku i kiełbasy.",
@@ -169,7 +188,11 @@ window.RECIPES = [
   {
     "id": "krewetki",
     "title": "Krewetki z chorizo z wiejskim chlebkiem",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Przystawki"
+    ],
     "portion": "4 porcje",
     "time": "ok. 20–25 min",
     "description": "Aromatyczne krewetki duszone z pikantnym chorizo, papryką i pomidorami.",
@@ -206,7 +229,11 @@ window.RECIPES = [
   {
     "id": "nalesniki-waniliowe",
     "title": "Naleśniki keto z serkiem waniliowym",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Śniadania",
+      "Ciasta i desery",
+      "Kolacja"
+    ],
     "portion": "2 porcje",
     "time": "ok. 15 min",
     "description": "Delikatne, kremowe i pachnące wanilią!",
@@ -235,7 +262,11 @@ window.RECIPES = [
   {
     "id": "pasta",
     "title": "Pasta jajeczna z tuńczykiem",
-    "category": "Kanapki i pasty",
+    "categories": [
+      "Śniadania",
+      "Kolacja",
+      "Przystawki"
+    ],
     "portion": "",
     "time": "",
     "description": "Szybka, prosta i niezwykle smaczna pasta na kanapki.",
@@ -261,7 +292,11 @@ window.RECIPES = [
   {
     "id": "placki-bananowe",
     "title": "Placki bananowe z kaszą manną",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Śniadania",
+      "Ciasta i desery",
+      "Kolacja"
+    ],
     "portion": "ok. 10–12 placków",
     "time": "",
     "description": "",
@@ -290,7 +325,11 @@ window.RECIPES = [
   {
     "id": "placki-chips",
     "title": "Placki ziemniaczane z chipsem z szynki parmeńskiej, jajkiem przepiórczym, jalapeño i koperkiem",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Przystawki",
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "ok. 40 min",
     "description": "",
@@ -323,7 +362,11 @@ window.RECIPES = [
   {
     "id": "mini-placuszki",
     "title": "Mini placuszki ziemniaczane",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "Drugie dania"
+    ],
     "portion": "",
     "time": "",
     "description": "Chrupiące z wierzchu, miękkie w środku mini placuszki ziemniaczane z serkiem, wodorostami wakame, papryczką jalapeño i rukolą.",
@@ -352,7 +395,10 @@ window.RECIPES = [
   {
     "id": "qurrito",
     "title": "Qurrito domowe",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "4 porcje",
     "time": "",
     "description": "Szybkie, sycące i bardzo smaczne!",
@@ -380,7 +426,10 @@ window.RECIPES = [
   {
     "id": "roladki",
     "title": "Roladki z szynki parmeńskiej",
-    "category": "Przekąski",
+    "categories": [
+      "Przystawki",
+      "Kolacja"
+    ],
     "portion": "2–4 porcje",
     "time": "ok. 20 min",
     "description": "Elegancka i szybka przekąska na każdą okazję!",
@@ -405,7 +454,11 @@ window.RECIPES = [
   {
     "id": "sajgonki",
     "title": "Sajgonki",
-    "category": "Przekąski",
+    "categories": [
+      "Przystawki",
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "ok. 10 sztuk",
     "time": "ok. 45 min",
     "description": "Chrupiące roladki z farszem mięsnym i warzywami, podawane z sosem słodko-kwaśnym.",
@@ -438,7 +491,9 @@ window.RECIPES = [
   {
     "id": "babeczki-pomidorowe",
     "title": "Pomidorowe babeczki z nadzieniem śliwkowym",
-    "category": "Ciasta i desery",
+    "categories": [
+      "Ciasta i desery"
+    ],
     "portion": "",
     "time": "Pieczenie: 35–40 min",
     "description": "Wilgotne, czekoladowe babeczki z pomidorami, orzechami i śliwkowym nadzieniem.",
@@ -472,7 +527,11 @@ window.RECIPES = [
   {
     "id": "bulki-preclowe",
     "title": "Bułeczki preclowe",
-    "category": "Pieczywo",
+    "categories": [
+      "Pieczywo",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "12 bułeczek",
     "time": "Pieczenie: 14–15 min",
     "description": "Złociste bułeczki z charakterystyczną preclową skórką.",
@@ -505,7 +564,11 @@ window.RECIPES = [
   {
     "id": "chlebek-rwany",
     "title": "Rwany chlebek czosnkowo-ziołowy",
-    "category": "Pieczywo",
+    "categories": [
+      "Pieczywo",
+      "Przystawki",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "Pieczenie: 40 min",
     "description": "Puszysty, aromatyczny chlebek do dzielenia!",
@@ -540,7 +603,9 @@ window.RECIPES = [
   {
     "id": "kinder-ciasto",
     "title": "Ciasto Kinder Bueno bez pieczenia",
-    "category": "Ciasta i desery",
+    "categories": [
+      "Ciasta i desery"
+    ],
     "portion": "Forma 24 × 24 cm",
     "time": "Ok. 45 min + min. 6 godz. chłodzenia",
     "description": "Kremowe, orzechowe i rozpływające się w ustach ciasto bez pieczenia.",
@@ -573,7 +638,10 @@ window.RECIPES = [
   {
     "id": "makowiec-gwiazda",
     "title": "Makowiec – gwiazda",
-    "category": "Ciasta i desery",
+    "categories": [
+      "Ciasta i desery",
+      "Wigilia"
+    ],
     "portion": "1 gwiazda o średnicy ok. 25 cm",
     "time": "Pieczenie: ok. 25 min",
     "description": "Efektowny drożdżowy makowiec w kształcie ośmioramiennej gwiazdy.",
@@ -606,7 +674,9 @@ window.RECIPES = [
   {
     "id": "oponki",
     "title": "Oponki serowe",
-    "category": "Ciasta i desery",
+    "categories": [
+      "Ciasta i desery"
+    ],
     "portion": "",
     "time": "",
     "description": "Tradycyjne, puszyste oponki z twarogu, posypane cukrem pudrem.",
@@ -638,7 +708,11 @@ window.RECIPES = [
   {
     "id": "poledwiczka-wedzenie",
     "title": "Polędwiczka z wędzarni",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "ok. 1–1,2 kg",
     "time": "Marynowanie: 3–5 dni",
     "description": "Delikatna i aromatyczna polędwiczka z domowej wędzarni.",
@@ -672,7 +746,11 @@ window.RECIPES = [
   {
     "id": "salceson-domowy",
     "title": "Salceson wiejski (domowy)",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "Ok. 1,5–2 kg",
     "time": "24 godz. peklowania + gotowanie i chłodzenie",
     "description": "Tradycyjny domowy wyrób z golonki, serc i ozorów.",
@@ -713,7 +791,11 @@ window.RECIPES = [
   {
     "id": "schab-wedzenie",
     "title": "Schab z wędzarni",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "ok. 2–2,5 kg",
     "time": "Marynowanie: 5 dni",
     "description": "Delikatny, soczysty i aromatyczny schab wieprzowy.",
@@ -747,7 +829,11 @@ window.RECIPES = [
   {
     "id": "slonina-wedzenie",
     "title": "Pyszna wędzona słonina",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "1 rolada (ok. 2–3 kg)",
     "time": "3 dni marynowania + wędzenie",
     "description": "Domowa aromatyczna rolada ze słoniny, idealna do pieczywa.",
@@ -777,7 +863,12 @@ window.RECIPES = [
   {
     "id": "szynka-wedzenie",
     "title": "Szynka z wędzarni",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja",
+      "Wielkanoc"
+    ],
     "portion": "ok. 2–3 kg",
     "time": "Marynowanie: 5 dni",
     "description": "Soczysta, aromatyczna szynka wieprzowa z domowej wędzarni.",
@@ -811,7 +902,11 @@ window.RECIPES = [
   {
     "id": "boczek-plat-wedzenie",
     "title": "Boczek płat wędzony",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "ok. 2,5–3 kg",
     "time": "Marynowanie: 5 dni",
     "description": "Tradycyjny, soczysty i aromatyczny boczek wędzony drewnem czereśniowym i dębowym.",
@@ -845,7 +940,11 @@ window.RECIPES = [
   {
     "id": "boczek-rolowany-wedzenie",
     "title": "Boczek rolowany z wędzarni",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "ok. 2,5–3 kg",
     "time": "Marynowanie: 5 dni",
     "description": "Soczysty, aromatyczny boczek rolowany z domowej wędzarni.",
@@ -880,7 +979,11 @@ window.RECIPES = [
   {
     "id": "kielbasa-cienka-dziczyzna",
     "title": "Kiełbasa cienka z dziczyzną",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "Ok. 7 kg mięsa",
     "time": "12 godz. marynowania + wędzenie",
     "description": "Tradycyjna, aromatyczna kiełbasa z dodatkiem dziczyzny, czosnku i jałowca.",
@@ -913,7 +1016,11 @@ window.RECIPES = [
   {
     "id": "schab-dojrzewajacy",
     "title": "Schab dojrzewający (domowy) – wariant pieczony",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "Ok. 2 kg",
     "time": "24 godz. marynowania + pieczenie",
     "description": "Aromatyczny schab w ziołach i papryce. Wariant po obróbce cieplnej zamiast niezweryfikowanego dojrzewania surowego mięsa.",
@@ -945,7 +1052,11 @@ window.RECIPES = [
   {
     "id": "indyk-szynkowar",
     "title": "Indyk z szynkowaru",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "Ok. 1 kg mięsa",
     "time": "Ok. 1 godz. gotowania + min. 12 godz. chłodzenia",
     "description": "Soczysta i aromatyczna domowa wędlina z udźca indyka.",
@@ -976,7 +1087,11 @@ window.RECIPES = [
   {
     "id": "karkowka-sloik",
     "title": "Karkówka ze słoika – do lodówki",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "2 kg mięsa",
     "time": "Marynowanie przez noc + gotowanie",
     "description": "Domowa karkówka do pieczywa z majerankiem, czosnkiem i delikatną galaretką – wersja do krótkiego przechowywania w lodówce.",
@@ -1009,7 +1124,11 @@ window.RECIPES = [
   {
     "id": "karkowka-wedzenie",
     "title": "Karkówka z wędzarni",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "ok. 2–2,5 kg",
     "time": "Marynowanie: 5 dni",
     "description": "Soczysta, aromatyczna karkówka z domowej wędzarni.",
@@ -1043,7 +1162,12 @@ window.RECIPES = [
   {
     "id": "kielbasa-biala",
     "title": "Swojska biała kiełbasa",
-    "category": "Domowe wędliny",
+    "categories": [
+      "Drugie dania",
+      "Śniadania",
+      "Kolacja",
+      "Wielkanoc"
+    ],
     "portion": "Ok. 2,5–3 kg kiełbasy",
     "time": "Ok. 3 godziny + chłodzenie",
     "description": "Domowa, tradycyjna biała kiełbasa – soczysta i aromatyczna.",
@@ -1075,7 +1199,10 @@ window.RECIPES = [
   {
     "id": "kiszka-ziemniaczana",
     "title": "Kiszka ziemniaczana",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "Pieczenie: ok. 1 godzina",
     "description": "Tradycyjna domowa kiszka z ziemniaków, boczku i cebuli.",
@@ -1103,7 +1230,12 @@ window.RECIPES = [
   {
     "id": "pasztet-wielkanoc",
     "title": "Pasztet wielkanocny",
-    "category": "Wielkanoc",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja",
+      "Wielkanoc"
+    ],
     "portion": "Keksówka ok. 30 cm",
     "time": "Ok. 2,5 godziny",
     "description": "Tradycyjny domowy pasztet mięsny – wilgotny, aromatyczny i pełen smaku.",
@@ -1140,7 +1272,10 @@ window.RECIPES = [
   {
     "id": "wigilia-barszcz-czerwony",
     "title": "Barszcz czerwony wigilijny",
-    "category": "Wigilia",
+    "categories": [
+      "Zupy",
+      "Wigilia"
+    ],
     "portion": "Ok. 6–8 porcji",
     "time": "Ok. 90 minut",
     "description": "Tradycyjny, aromatyczny barszcz wigilijny z buraków, podawany z uszkami.",
@@ -1175,7 +1310,10 @@ window.RECIPES = [
   {
     "id": "wigilia-grzybowa",
     "title": "Wigilijna zupa grzybowa",
-    "category": "Wigilia",
+    "categories": [
+      "Zupy",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "Ok. 60 minut + moczenie 8 godz.",
     "description": "Aromatyczna wigilijna zupa z suszonych grzybów.",
@@ -1211,7 +1349,10 @@ window.RECIPES = [
   {
     "id": "wigilia-karp",
     "title": "Karp pieczony – dzwonka",
-    "category": "Wigilia",
+    "categories": [
+      "Drugie dania",
+      "Wigilia"
+    ],
     "portion": "Ok. 4 porcje",
     "time": "Ok. 60 minut",
     "description": "Tradycyjny karp w chrupiącej panierce, pieczony w piekarniku.",
@@ -1242,7 +1383,10 @@ window.RECIPES = [
   {
     "id": "wigilia-kompot",
     "title": "Kompot wigilijny z suszu",
-    "category": "Wigilia",
+    "categories": [
+      "Ciasta i desery",
+      "Wigilia"
+    ],
     "portion": "Ok. 8–10 porcji",
     "time": "Ok. 40 minut + ewentualne namaczanie",
     "description": "Aromatyczny kompot z suszonych owoców, nieodzowny element wigilijnego stołu.",
@@ -1270,7 +1414,11 @@ window.RECIPES = [
   {
     "id": "wigilia-lazanki",
     "title": "Łazanki z kapustą chili i grzybami",
-    "category": "Wigilia",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 1 godzina + moczenie",
     "description": "Aromatyczne, lekko pikantne łazanki z kiszoną kapustą, grzybami i ziołami.",
@@ -1303,7 +1451,11 @@ window.RECIPES = [
   {
     "id": "wigilia-sledzie-czosnkowe",
     "title": "Filety śledziowe w sosie pietruszkowo-czosnkowym",
-    "category": "Wigilia",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "",
     "description": "Kremowy sos z pietruszką i czosnkiem – połączenie, które okazało się strzałem w dziesiątkę.",
@@ -1331,7 +1483,12 @@ window.RECIPES = [
   {
     "id": "wigilia-sledzik-cebulka",
     "title": "Śledzik z cebulką i koperkiem",
-    "category": "Wigilia",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "24 godz. chłodzenia",
     "description": "Śledzik w oliwie z oliwek – idealny na święta i śniadanie.",
@@ -1361,7 +1518,11 @@ window.RECIPES = [
   {
     "id": "wigilia-tatar-sledz",
     "title": "Tatar ze śledzia",
-    "category": "Wigilia",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "",
     "description": "W sam raz na Wigilię – tradycyjny, aromatyczny i pełen smaku.",
@@ -1393,7 +1554,10 @@ window.RECIPES = [
   {
     "id": "salatka-ziemniaczana",
     "title": "Sałatka ziemniaczana z ogórkiem i rzodkiewką",
-    "category": "Sałatki",
+    "categories": [
+      "Przystawki",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Pyszna, wiosenna sałatka z młodych ziemniaków i kremowym dipem czosnkowym.",
@@ -1432,7 +1596,11 @@ window.RECIPES = [
   {
     "id": "smalec-fasola",
     "title": "Smalec z fasoli",
-    "category": "Kanapki i pasty",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "Ok. 6–8 porcji",
     "time": "",
     "description": "Pyszna roślinna alternatywa dla tradycyjnego smalcu.",
@@ -1462,7 +1630,11 @@ window.RECIPES = [
   {
     "id": "smalec-wiejski",
     "title": "Wiejski smalczyk z cebulką",
-    "category": "Kanapki i pasty",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Tradycyjny wiejski smalczyk, który kojarzy się z dzieciństwem.",
@@ -1490,7 +1662,10 @@ window.RECIPES = [
   {
     "id": "tatar-wolowy-kromka",
     "title": "Tatar wołowy z jajkiem w koszulce",
-    "category": "Kanapki i pasty",
+    "categories": [
+      "Przystawki",
+      "Kolacja"
+    ],
     "portion": "Ok. 4 porcje",
     "time": "",
     "description": "Grzanki z wołowiną, korniszonami i jajkiem w koszulce. W tradycyjnym wariancie mięso jest surowe, co niesie ryzyko zakażeń pokarmowych.",
@@ -1522,7 +1697,10 @@ window.RECIPES = [
   {
     "id": "wegeburger-bulgur",
     "title": "Wegeburger z kaszy bulgur",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "Pieczenie: ok. 20 minut",
     "description": "Aromatyczny, sycący burger z kaszy bulgur, kiszonej kapusty i grzybów.",
@@ -1556,7 +1734,10 @@ window.RECIPES = [
   {
     "id": "zapiekanki-bagietka",
     "title": "Domowe zapiekanki na bagietce",
-    "category": "Przekąski",
+    "categories": [
+      "Kolacja",
+      "Przystawki"
+    ],
     "portion": "4 zapiekanki",
     "time": "Zapiekanie: 8–12 minut",
     "description": "Chrupiące, z szynką, pieczarkami i dużą ilością sera.",
@@ -1587,7 +1768,12 @@ window.RECIPES = [
   {
     "id": "prl-awanturka",
     "title": "Awanturka w stylu PRL",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Śniadania",
+      "Kolacja",
+      "Przystawki",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 15 minut",
     "description": "Prosta, klasyczna pasta z twarogu i szprotek, jak dawniej!",
@@ -1617,7 +1803,10 @@ window.RECIPES = [
   {
     "id": "prl-blok-czekoladowy",
     "title": "Blok czekoladowy – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Ciasta i desery",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 20 minut + chłodzenie przez noc",
     "description": "Kultowy blok czekoladowy z mleka w proszku i herbatników, bez pieczenia.",
@@ -1645,7 +1834,11 @@ window.RECIPES = [
   {
     "id": "prl-fasolka-bretonsku",
     "title": "Tradycyjna fasolka po bretońsku – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "PRL"
+    ],
     "portion": "",
     "time": "",
     "description": "Kultowe, sycące danie z białej fasoli, kiełbasy i boczku w sosie pomidorowym.",
@@ -1676,7 +1869,10 @@ window.RECIPES = [
   {
     "id": "prl-flaczki-skora-kurczaka",
     "title": "Skóra z kurczaka à la flaczki – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Zupy",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 60 minut",
     "description": "Aromatyczna zupa na rosole, ze skórkami z kurczaka pokrojonymi jak flaczki.",
@@ -1709,7 +1905,11 @@ window.RECIPES = [
   {
     "id": "prl-zimne-nozki",
     "title": "Zimne nóżki – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 5 godzin + chłodzenie przez noc",
     "description": "Tradycyjna galareta wieprzowa z naturalnie tężejącego wywaru.",
@@ -1743,7 +1943,11 @@ window.RECIPES = [
   {
     "id": "prl-hotdog-pieczarki",
     "title": "Hot-dog – smak PRL-u (bułka z pieczarkami)",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Kolacja",
+      "Przystawki",
+      "PRL"
+    ],
     "portion": "4 sztuki",
     "time": "Ok. 25 minut",
     "description": "Kultowa wydrążona bułka z gorącym pieczarkowym farszem.",
@@ -1771,7 +1975,13 @@ window.RECIPES = [
   {
     "id": "prl-jajka-majonez",
     "title": "Jajka w majonezie – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja",
+      "PRL",
+      "Wielkanoc"
+    ],
     "portion": "6 porcji",
     "time": "",
     "description": "Klasyczna przystawka z dawnych stołów, domowych przyjęć i barów mlecznych.",
@@ -1797,7 +2007,12 @@ window.RECIPES = [
   {
     "id": "wigilia-makaron-mak",
     "title": "Wigilijny makaron z makiem i rodzynkami – smak PRL-u",
-    "category": "Wigilia",
+    "categories": [
+      "Ciasta i desery",
+      "Drugie dania",
+      "Wigilia",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 60 minut",
     "description": "Tradycyjne wigilijne danie z makiem, miodem i rodzynkami.",
@@ -1826,7 +2041,14 @@ window.RECIPES = [
   {
     "id": "prl-salatka-jarzynowa",
     "title": "Sałatka jarzynowa – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Przystawki",
+      "Śniadania",
+      "Kolacja",
+      "PRL",
+      "Wigilia",
+      "Wielkanoc"
+    ],
     "portion": "",
     "time": "Ok. 60 minut + chłodzenie",
     "description": "Klasyczna sałatka z gotowanych warzyw, ogórków kiszonych, jabłka i majonezu.",
@@ -1859,7 +2081,10 @@ window.RECIPES = [
   {
     "id": "prl-kogel-mogel",
     "title": "Kogel-mogel – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Ciasta i desery",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 10 minut",
     "description": "Klasyczny deser ucierany z pasteryzowanych żółtek i cukru, również w wersji kakaowej.",
@@ -1882,7 +2107,11 @@ window.RECIPES = [
   {
     "id": "prl-kotlety-jajeczne",
     "title": "Kotlety jajeczne – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 30 minut",
     "description": "Złociste kotleciki z gotowanych jajek, cebuli i szczypiorku.",
@@ -1913,7 +2142,10 @@ window.RECIPES = [
   {
     "id": "prl-krem-sultanski",
     "title": "Krem sułtański – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Ciasta i desery",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 30 minut + chłodzenie",
     "description": "Dwukolorowy deser na kremie żółtkowo-maślanym z kakao, rodzynkami i aromatem rumowym.",
@@ -1942,7 +2174,10 @@ window.RECIPES = [
   {
     "id": "prl-rosol-staropolski",
     "title": "Rosół staropolski na podrobach – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Zupy",
+      "PRL"
+    ],
     "portion": "Ok. 6 porcji",
     "time": "Gotowanie: ok. 3 godziny",
     "description": "Aromatyczny domowy rosół z kilkoma rodzajami mięsa i podrobami, podawany z ziemniakami.",
@@ -1977,7 +2212,11 @@ window.RECIPES = [
   {
     "id": "prl-schabowe-mortadela",
     "title": "Schabowe z mortadeli – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "PRL"
+    ],
     "portion": "4 plastry",
     "time": "Ok. 20 minut",
     "description": "Klasyczne kotlety z mortadeli w chrupiącej panierce.",
@@ -2005,7 +2244,11 @@ window.RECIPES = [
   {
     "id": "prl-swierzonka",
     "title": "Świerzonka ze świniobicia – smak PRL-u",
-    "category": "Dania z PRL-u",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "PRL"
+    ],
     "portion": "",
     "time": "Ok. 2,5–3 godziny",
     "description": "Tradycyjna potrawa z podgardla, wieprzowiny i wątroby, z cebulą i majerankiem.",
@@ -2037,7 +2280,10 @@ window.RECIPES = [
   {
     "id": "fasolka-chorizo",
     "title": "Fasolka z chorizo",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 60 minut",
     "description": "Aromatyczne, sycące danie z białą fasolą, chorizo, wieprzowiną i pomidorami.",
@@ -2073,7 +2319,11 @@ window.RECIPES = [
   {
     "id": "frytki-seler",
     "title": "Frytki z selera",
-    "category": "Przekąski",
+    "categories": [
+      "Przystawki",
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "Pieczenie: 20–30 minut + kilka godzin marynowania",
     "description": "Prosta przekąska z piekarnika, z selera korzeniowego, oliwy i przypraw.",
@@ -2100,7 +2350,9 @@ window.RECIPES = [
   {
     "id": "golabki-pomidorowe",
     "title": "Gołąbki tradycyjne w sosie pomidorowym",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "",
     "time": "Ok. 2 godz. 15 minut",
     "description": "Klasyczne domowe gołąbki z farszem wieprzowo-ryżowym i kremowym sosem pomidorowym.",
@@ -2136,7 +2388,9 @@ window.RECIPES = [
   {
     "id": "sos-pieczarkowy",
     "title": "Sos pieczarkowy – tradycyjny",
-    "category": "Sosy i dodatki",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "4 porcje",
     "time": "Ok. 20–25 minut",
     "description": "Klasyczny, domowy kremowy sos pieczarkowy. Poziom trudności: łatwy.",
@@ -2167,7 +2421,9 @@ window.RECIPES = [
   {
     "id": "gulasz-wegierski",
     "title": "Gulasz węgierski",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "",
     "time": "Duszenie: ok. 60 minut",
     "description": "Aromatyczny gulasz wieprzowy z trzema kolorami papryki i wędzoną papryką.",
@@ -2200,7 +2456,9 @@ window.RECIPES = [
   {
     "id": "gulasz-wieprzowy",
     "title": "Gulasz wieprzowy – tradycyjny",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "4–6 porcji",
     "time": "Duszenie: ok. 60–90 minut",
     "description": "Klasyczny, domowy gulasz z soczystej wieprzowiny w sosie z cebulą i majerankiem. Poziom trudności: łatwy.",
@@ -2234,7 +2492,9 @@ window.RECIPES = [
   {
     "id": "kotlet-mielony-niespodzianka",
     "title": "Kotlet mielony z niespodzianką",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "6 porcji",
     "time": "Mrożenie farszu: min. 1–2 godziny",
     "description": "Soczyste kotlety z aromatycznym farszem pieczarkowym.",
@@ -2264,7 +2524,9 @@ window.RECIPES = [
   {
     "id": "kwasnica-goralska",
     "title": "Kwaśnica góralska",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "Ok. 6 porcji",
     "time": "",
     "description": "Aromatyczna, sycąca zupa z kiszonej kapusty, wędzonego boczku i kiełbasy.",
@@ -2300,7 +2562,9 @@ window.RECIPES = [
   {
     "id": "lesny-bigos",
     "title": "Leśny bigos",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "",
     "time": "Duszenie: ok. 2–2,5 godziny",
     "description": "Aromatyczny, esencjonalny bigos z mięsem z dzika, cienką kiełbasą wiejską na dziczyźnie i śliwką.",
@@ -2339,7 +2603,9 @@ window.RECIPES = [
   {
     "id": "flaki-boczniak-rosol",
     "title": "Flaki z boczniaka na rosole",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 30 minut",
     "description": "Aromatyczna, sycąca zupa z boczniaków i marchwi, na rosole lub bulionie warzywnym.",
@@ -2370,7 +2636,10 @@ window.RECIPES = [
   {
     "id": "krem-cukinia-rosol",
     "title": "Krem z cukinii na rosole",
-    "category": "Zupy",
+    "categories": [
+      "Zupy",
+      "Kolacja"
+    ],
     "portion": "4 porcje",
     "time": "Gotowanie: ok. 20–25 minut",
     "description": "Delikatny, aksamitny krem z cukinii na domowym rosole. Poziom trudności: łatwy.",
@@ -2403,7 +2672,9 @@ window.RECIPES = [
   {
     "id": "fasolowa-rosol",
     "title": "Fasolowa na rosole",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 50 minut",
     "description": "Sycąca i aromatyczna zupa fasolowa na domowym rosole z suszonymi grzybami.",
@@ -2436,7 +2707,9 @@ window.RECIPES = [
   {
     "id": "flaczki-gaski-rosol",
     "title": "Flaczki z gąsek na rosole",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 40 minut + moczenie",
     "description": "Rozgrzewająca zupa grzybowa z marchewką i majerankiem. W razie braku pewnie zidentyfikowanych grzybów użyj hodowlanych boczniaków.",
@@ -2467,7 +2740,9 @@ window.RECIPES = [
   {
     "id": "pomidorowa-kurkuma-rosol",
     "title": "Pomidorowa na rosole z kurkumą i pieprzem",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "4–6 porcji",
     "time": "Ok. 40–60 minut (wg planszy; czas przygotowania rosołu może być dłuższy)",
     "description": "Klasyczna pomidorowa na domowym rosole z kurkumą i świeżo mielonym pieprzem. Poziom trudności: łatwy.",
@@ -2504,7 +2779,10 @@ window.RECIPES = [
   {
     "id": "parowkowa-rosol",
     "title": "Zupa parówkowa na rosole",
-    "category": "Zupy",
+    "categories": [
+      "Zupy",
+      "Kolacja"
+    ],
     "portion": "4 porcje",
     "time": "Gotowanie: ok. 25–30 minut",
     "description": "Prosta domowa zupa z parówkami, ziemniakami i warzywami na aromatycznym rosole. Poziom trudności: łatwy.",
@@ -2538,7 +2816,11 @@ window.RECIPES = [
   {
     "id": "pierogi-kapusta-grzyby",
     "title": "Pierogi z kapustą i grzybami",
-    "category": "Pierogi i kluski",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Wigilia"
+    ],
     "portion": "",
     "time": "",
     "description": "Tradycyjne pierogi z aromatycznym farszem z kapusty kiszonej i suszonych grzybów.",
@@ -2573,7 +2855,10 @@ window.RECIPES = [
   {
     "id": "pierogi-kaszanka",
     "title": "Pierogi z kaszanką",
-    "category": "Pierogi i kluski",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Tradycyjna, wyrazista wersja pierogów z aromatyczną kaszanką i cebulką.",
@@ -2605,7 +2890,10 @@ window.RECIPES = [
   {
     "id": "pierogi-ruskie",
     "title": "Pierogi ruskie",
-    "category": "Pierogi i kluski",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "",
     "time": "",
     "description": "Tradycyjne pierogi z kremowym farszem z twarogu i ziemniaków.",
@@ -2638,7 +2926,11 @@ window.RECIPES = [
   {
     "id": "placki-ziemniaczane-klasyczne",
     "title": "Placki ziemniaczane",
-    "category": "Naleśniki i placki",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Przystawki"
+    ],
     "portion": "",
     "time": "",
     "description": "Klasyczne placki ziemniaczane bez dodatkowych składników, złociste i chrupiące.",
@@ -2667,7 +2959,9 @@ window.RECIPES = [
   {
     "id": "porka-okrasa",
     "title": "Porka z okrasą",
-    "category": "Dania główne",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "4 porcje",
     "time": "",
     "description": "Tradycyjny smak dzieciństwa – ziemniaki tłuczone z mąką, cebulką i skwarkami.",
@@ -2694,7 +2988,9 @@ window.RECIPES = [
   {
     "id": "kluski-slaskie-domowe",
     "title": "Domowe kluseczki śląskie",
-    "category": "Pierogi i kluski",
+    "categories": [
+      "Drugie dania"
+    ],
     "portion": "Ok. 4 porcje",
     "time": "",
     "description": "Tradycyjne polskie danie z ziemniaków, idealne do sosów.",
@@ -2721,7 +3017,10 @@ window.RECIPES = [
   {
     "id": "szare-kopytka",
     "title": "Szare kopytka jak u babci",
-    "category": "Pierogi i kluski",
+    "categories": [
+      "Drugie dania",
+      "Kolacja"
+    ],
     "portion": "Ok. 4 porcje",
     "time": "",
     "description": "Tradycyjne kopytka z surowych i gotowanych ziemniaków, z okrasą.",
@@ -2752,7 +3051,9 @@ window.RECIPES = [
   {
     "id": "zalewajka-bogata",
     "title": "Zalewajka na bogato",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "",
     "time": "",
     "description": "Syta i aromatyczna zupa z kiełbasą, boczkiem, ziemniakami i grzybami.",
@@ -2791,7 +3092,9 @@ window.RECIPES = [
   {
     "id": "zupa-cebulowa-pulpeciki",
     "title": "Zupa cebulowa z pulpecikami",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "4 porcje",
     "time": "Gotowanie: ok. 30–40 minut",
     "description": "Aromatyczna, sycąca zupa cebulowa na warzywnym wywarze z delikatnymi pulpecikami.",
@@ -2838,7 +3141,9 @@ window.RECIPES = [
   {
     "id": "zupa-gulaszowa",
     "title": "Zupa gulaszowa",
-    "category": "Zupy",
+    "categories": [
+      "Zupy"
+    ],
     "portion": "",
     "time": "",
     "description": "Pożywna zupa wołowa z papryką, ziemniakami i pomidorami, w sam raz na zimne dni.",
@@ -2872,7 +3177,10 @@ window.RECIPES = [
   {
     "id": "zupa-serowa-pulpeciki",
     "title": "Zupa krem serowy z pulpecikami",
-    "category": "Zupy",
+    "categories": [
+      "Zupy",
+      "Kolacja"
+    ],
     "portion": "4–6 porcji",
     "time": "",
     "description": "Aksamitna, kremowa zupa serowa z mięsnymi pulpecikami i pieczarkami.",
@@ -2915,7 +3223,10 @@ window.RECIPES = [
   {
     "id": "zurek-wielkanocny",
     "title": "Żurek wielkanocny",
-    "category": "Wielkanoc",
+    "categories": [
+      "Zupy",
+      "Wielkanoc"
+    ],
     "portion": "",
     "time": "",
     "description": "Aromatyczna, tradycyjna zupa na zakwasie, z kiełbasą, wędzonką i jajkiem.",
@@ -2952,7 +3263,11 @@ window.RECIPES = [
   {
     "id": "corn-dog-air-fryer",
     "title": "Corn Dog z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "Air Fryer"
+    ],
     "portion": "12 szt.",
     "time": "Pieczenie: ok. 8 min w 200°C",
     "difficulty": "Łatwy",
@@ -2986,7 +3301,11 @@ window.RECIPES = [
   {
     "id": "pieczony-losos-air-fryer",
     "title": "Pieczony łosoś z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Air Fryer"
+    ],
     "portion": "4 porcje",
     "time": "Pieczenie: 8–12 min w 190°C",
     "difficulty": "Łatwy",
@@ -3018,7 +3337,10 @@ window.RECIPES = [
   {
     "id": "schabowy-panko-air-fryer",
     "title": "Schabowy w panko z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Air Fryer"
+    ],
     "portion": "4 szt.",
     "time": "Pieczenie: ok. 11 min · marynowanie: 2 godz.",
     "difficulty": "Łatwy",
@@ -3049,7 +3371,12 @@ window.RECIPES = [
   {
     "id": "skrzydelka-koreanskie-air-fryer",
     "title": "Skrzydełka po koreańsku z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Przystawki",
+      "Air Fryer"
+    ],
     "portion": "15 szt. (ok. 1,2 kg)",
     "time": "Pieczenie: ok. 15 min na partię · marynowanie: min. 30 min",
     "difficulty": "Łatwy",
@@ -3082,7 +3409,11 @@ window.RECIPES = [
   {
     "id": "filety-ryba-panierka-air-fryer",
     "title": "Filety z ryby w panierce z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Air Fryer"
+    ],
     "portion": "4 porcje",
     "time": "Pieczenie: 10–12 min w 200°C",
     "difficulty": "Łatwy",
@@ -3116,7 +3447,14 @@ window.RECIPES = [
   {
     "id": "soczysta-szynka-air-fryer",
     "title": "Soczysta szynka z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Śniadania",
+      "Kolacja",
+      "Przystawki",
+      "Air Fryer",
+      "Wielkanoc"
+    ],
     "portion": "4–6 porcji",
     "time": "Pieczenie: 55–70 min · marynowanie: min. 3 godz.",
     "difficulty": "Łatwy",
@@ -3148,7 +3486,11 @@ window.RECIPES = [
   {
     "id": "szparagi-parmenskie-air-fryer",
     "title": "Szparagi w szynce parmeńskiej z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Przystawki",
+      "Kolacja",
+      "Air Fryer"
+    ],
     "portion": "2 porcje",
     "time": "Pieczenie: 8–10 min w 180°C",
     "difficulty": "Łatwy",
@@ -3176,7 +3518,10 @@ window.RECIPES = [
   {
     "id": "zlocisty-kurczak-air-fryer",
     "title": "Złocisty kurczak z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Air Fryer"
+    ],
     "portion": "1 kurczak",
     "time": "Pieczenie: ok. 60 min · marynowanie: min. 3 godz.",
     "difficulty": "Łatwy",
@@ -3209,7 +3554,11 @@ window.RECIPES = [
   {
     "id": "kotlety-mielone-air-fryer",
     "title": "Kotlety mielone z Air Fryera",
-    "category": "Air Fryer",
+    "categories": [
+      "Drugie dania",
+      "Kolacja",
+      "Air Fryer"
+    ],
     "portion": "6 szt.",
     "time": "Pieczenie: 18–22 min w 180°C",
     "difficulty": "Łatwy",
@@ -3245,7 +3594,11 @@ window.RECIPES = [
   {
     "id": "krem-pomidory-lidlomix",
     "title": "Krem z pomidorów z grzankami, serem i chipsami z bekonu z Lidlomixa",
-    "category": "Lidlomix",
+    "categories": [
+      "Zupy",
+      "Kolacja",
+      "Lidlomix"
+    ],
     "portion": "4–6 porcji",
     "time": "Ok. 35 min",
     "difficulty": "Łatwy",
@@ -3287,7 +3640,10 @@ window.RECIPES = [
   {
     "id": "zolnierska-grochowka-lidlomix",
     "title": "Żołnierska grochówka z Lidlomixa",
-    "category": "Lidlomix",
+    "categories": [
+      "Zupy",
+      "Lidlomix"
+    ],
     "portion": "",
     "time": "Gotowanie: ok. 65–75 min · namaczanie: 2 godz.",
     "difficulty": "Łatwy",
