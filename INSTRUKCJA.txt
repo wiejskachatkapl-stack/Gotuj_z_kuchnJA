@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1008 | 72 przepisy
+Wersja 1009 | 92 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -71,3 +71,9 @@ W smalcu z fasoli usunięto powtórzenie dodawania cebuli; doprecyzowano przygot
 AKTUALIZACJA v1008 (z v1007)
 Rozpakuj paczkę aktualizacji do katalogu głównego istniejącej aplikacji v1007 i nadpisz zmienione pliki. Nie usuwaj pozostałych. Dodano 14 nowych przepisów (łącznie 72), w tym 7 dań z PRL-u. Nowa kategoria: Sosy i dodatki. Fasolka z chorizo oraz oba gulasze stanowią odrębne przepisy.
 Uzupełniono brakujące składniki występujące w krokach, poprawiono oczywiste literówki i doprecyzowano bezpieczną obróbkę termiczną, m.in. kotletów z zamrożonym farszem, potraw jajecznych i drobiu. Źródło: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+
+
+AKTUALIZACJA v1009 (z v1008)
+Rozpakuj paczkę aktualizacji do katalogu głównego wersji v1008 i nadpisz zmienione pliki. Zachowaj wszystkie pozostałe pliki. Dodano 20 przepisów (łącznie 92), w tym 11 w kategorii Zupy oraz 5 w kategorii Pierogi i kluski. Żurek znajduje się w kategorii Wielkanoc. Klasyczne placki różnią się od wcześniejszych wariantów.
+Doprecyzowano składniki i kroki, m.in. dodanie zakwasu do zalewajki, śmietanki do pomidorowej, czosnku, pora i pozostałych składników z plansz, a także bezpieczną obróbkę mięsa i grzybów. W flaczkach z gąsek wykluczono gąskę zielonkę; można użyć hodowlanych boczniaków. W kluskach śląskich zachowano proporcje z planszy z uwagą o próbnej klusce.
+Źródła wskazówek bezpieczeństwa: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety ; https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures ; https://www.gov.pl/web/psse-radom/bezpieczne-grzybobranie ; https://www.lasy.gov.pl/pl/informacje/publikacje/dla-nauczycieli/bezpieczne-grzybobranie-1/bezpieczne-grzybobranie.pdf ; https://www.gov.pl/web/rolnictwo/badanie-na-obecnosc-wlosni-miesa-przeznaczonego-na-uzytek-wlasny--bezplatne ; https://www.cdc.gov/mmwr/volumes/73/wr/mm7320a2.htm
