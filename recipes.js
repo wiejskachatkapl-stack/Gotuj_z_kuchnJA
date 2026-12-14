@@ -1822,5 +1822,443 @@ window.RECIPES = [
     "serving": "",
     "credit": "",
     "image": "assets/photos/wigilia-makaron-mak.webp"
+  },
+  {
+    "id": "prl-salatka-jarzynowa",
+    "title": "Sałatka jarzynowa – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 60 minut + chłodzenie",
+    "description": "Klasyczna sałatka z gotowanych warzyw, ogórków kiszonych, jabłka i majonezu.",
+    "ingredients": [
+      "4 ziemniaki",
+      "3 marchewki",
+      "2 korzenie pietruszki",
+      "½ selera korzeniowego",
+      "4 jajka",
+      "4 ogórki kiszone",
+      "1 kwaśne jabłko",
+      "1 puszka groszku konserwowego",
+      "5 łyżek majonezu",
+      "1 łyżeczka musztardy",
+      "Sól i pieprz"
+    ],
+    "steps": [
+      "Warzywa korzeniowe umyj i ugotuj w łupinach do miękkości. Ostudź i obierz.",
+      "Jajka ugotuj na twardo i obierz.",
+      "Warzywa, jajka, ogórki i obrane jabłko pokrój w drobną kostkę.",
+      "Dodaj odsączony groszek, majonez i musztardę.",
+      "Dopraw solą i pieprzem, delikatnie wymieszaj.",
+      "Schłódź w lodówce przed podaniem."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-salatka-jarzynowa.webp"
+  },
+  {
+    "id": "prl-kogel-mogel",
+    "title": "Kogel-mogel – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 10 minut",
+    "description": "Klasyczny deser ucierany z pasteryzowanych żółtek i cukru, również w wersji kakaowej.",
+    "ingredients": [
+      "2 żółtka pasteryzowane",
+      "6 łyżeczek cukru",
+      "1 łyżeczka kakao (opcjonalnie)"
+    ],
+    "steps": [
+      "Żółtka przełóż do kubka.",
+      "Dodaj cukier i ucieraj energicznie łyżeczką, aż cukier się rozpuści, a masa stanie się jasna i puszysta.",
+      "Jeśli lubisz wersję kakaową, dodaj kakao i dokładnie wymieszaj.",
+      "Podawaj od razu."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-kogel-mogel.webp"
+  },
+  {
+    "id": "prl-kotlety-jajeczne",
+    "title": "Kotlety jajeczne – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 30 minut",
+    "description": "Złociste kotleciki z gotowanych jajek, cebuli i szczypiorku.",
+    "ingredients": [
+      "6 jajek ugotowanych na twardo",
+      "1 surowe jajko",
+      "1 mała cebula",
+      "2–3 łyżki bułki tartej",
+      "1 łyżka mąki pszennej",
+      "2 łyżki szczypiorku",
+      "Sól i pieprz",
+      "Bułka tarta do panierowania",
+      "Olej do smażenia"
+    ],
+    "steps": [
+      "Ugotowane jajka obierz i rozgnieć widelcem.",
+      "Cebulę drobno pokrój i zeszklij na oleju.",
+      "Połącz jajka z cebulą, surowym jajkiem, mąką, bułką tartą i szczypiorkiem. Dopraw solą i pieprzem.",
+      "Wyrób masę, uformuj kotleciki i obtocz w bułce tartej.",
+      "Smaż na średnim ogniu z obu stron na złoty kolor, aż środek się zetnie i osiągnie 71°C.",
+      "Podawaj z ziemniakami i mizerią."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-kotlety-jajeczne.webp"
+  },
+  {
+    "id": "prl-krem-sultanski",
+    "title": "Krem sułtański – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 30 minut + chłodzenie",
+    "description": "Dwukolorowy deser na kremie żółtkowo-maślanym z kakao, rodzynkami i aromatem rumowym.",
+    "ingredients": [
+      "4 żółtka jaj",
+      "1 szklanka cukru (ok. 200 g)",
+      "1 szklanka mleka (250 ml)",
+      "250 g masła w temperaturze pokojowej",
+      "2 łyżki kakao",
+      "2 łyżki rodzynek (sułtanek)",
+      "Aromat rumowy (ilość zgodna z etykietą produktu; na planszy 1 łyżka lub kilka kropli)"
+    ],
+    "steps": [
+      "Żółtka utrzyj z cukrem na jasną, puszystą masę.",
+      "Mleko zagotuj, a następnie powoli, cały czas mieszając, wlej do utartych żółtek.",
+      "Przelej do garnka i podgrzewaj na małym ogniu, cały czas mieszając, aż krem zgęstnieje i osiągnie co najmniej 71°C. Nie doprowadzaj do gwałtownego wrzenia.",
+      "Ostudź krem, a następnie ucieraj z miękkim masłem na gładką masę.",
+      "Podziel krem na dwie części. Do jednej dodaj kakao, do drugiej rodzynki i aromat rumowy.",
+      "Przekładaj warstwami do pucharków lub salaterki i wstaw do lodówki na minimum 2 godziny."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-krem-sultanski.webp"
+  },
+  {
+    "id": "prl-rosol-staropolski",
+    "title": "Rosół staropolski na podrobach – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "Ok. 6 porcji",
+    "time": "Gotowanie: ok. 3 godziny",
+    "description": "Aromatyczny domowy rosół z kilkoma rodzajami mięsa i podrobami, podawany z ziemniakami.",
+    "ingredients": [
+      "Porcja rosołowa z kurczaka",
+      "Skrzydło z indyka",
+      "2 szyje z kaczki",
+      "Wołowina rosołowa",
+      "Kilka serc drobiowych",
+      "2 żołądki z gęsi",
+      "Kilka żołądków drobiowych",
+      "2 wątróbki drobiowe",
+      "Włoszczyzna",
+      "1 cebula",
+      "2 ząbki czosnku",
+      "Lubczyk świeży lub suszony",
+      "Sól i pieprz",
+      "Woda do zalania mięsa",
+      "Ugotowane ziemniaki do podania"
+    ],
+    "steps": [
+      "Mięso i podroby oczyść bez płukania surowego drobiu pod bieżącą wodą. Zalej zimną wodą, dodaj przyprawy i zagotuj.",
+      "Dodaj włoszczyznę, czosnek i opaloną cebulę.",
+      "Gotuj ok. 3 godziny na wolnym ogniu, aby powstał esencjonalny rosół. Mięso i podroby drobiowe muszą być ugotowane (co najmniej 74°C wewnątrz).",
+      "Podawaj z ugotowanymi ziemniakami."
+    ],
+    "tip": "Można podawać również z makaronem lub kaszą manną.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-rosol-staropolski.webp"
+  },
+  {
+    "id": "prl-schabowe-mortadela",
+    "title": "Schabowe z mortadeli – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "4 plastry",
+    "time": "Ok. 20 minut",
+    "description": "Klasyczne kotlety z mortadeli w chrupiącej panierce.",
+    "ingredients": [
+      "350 g mortadeli (4 plastry)",
+      "20 g mąki pszennej",
+      "1 jajko",
+      "60 g bułki tartej",
+      "80 g tłuszczu do smażenia (olej lub smalec)",
+      "Odrobina mleka lub wody",
+      "Pieprz do smaku"
+    ],
+    "steps": [
+      "Zdejmij osłonkę z mortadeli i pokrój ją w grube plastry.",
+      "Plastry lekko zwilż mlekiem lub wodą. Dopraw pieprzem.",
+      "Obtocz kolejno w mące, roztrzepanym jajku i bułce tartej.",
+      "Smaż na rozgrzanym tłuszczu z obu stron, aż panierka będzie złocista i chrupiąca, a jajko w panierce całkowicie się zetnie.",
+      "Podawaj z ziemniakami i ulubioną surówką."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-schabowe-mortadela.webp"
+  },
+  {
+    "id": "prl-swierzonka",
+    "title": "Świerzonka ze świniobicia – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 2,5–3 godziny",
+    "description": "Tradycyjna potrawa z podgardla, wieprzowiny i wątroby, z cebulą i majerankiem.",
+    "ingredients": [
+      "1 kg podgardla wieprzowego",
+      "500 g mięsa wieprzowego (np. z łopatki)",
+      "500 g wątroby wieprzowej",
+      "2–3 cebule",
+      "3–4 ząbki czosnku",
+      "2 liście laurowe",
+      "5 ziaren ziela angielskiego",
+      "Sól i pieprz do smaku",
+      "Ok. 1 łyżeczka majeranku",
+      "Woda do gotowania"
+    ],
+    "steps": [
+      "Mięso, podgardle i wątrobę oczyść i pokrój w kostkę (ok. 2–3 cm).",
+      "Cebulę i czosnek drobno posiekaj.",
+      "W dużym garnku zagotuj mięso i podgardle z liśćmi laurowymi i zielem angielskim. Gotuj na małym ogniu ok. 1,5–2 godziny, aż mięso będzie miękkie.",
+      "Pod koniec gotowania dodaj wątrobę, cebulę i czosnek. Duś jeszcze ok. 15–20 minut lub dłużej, aż wątroba będzie w pełni ugotowana.",
+      "Dopraw solą, pieprzem i majerankiem do smaku, mieszając.",
+      "Podawaj na gorąco z pieczywem."
+    ],
+    "tip": "Używaj mięsa i podrobów z legalnego, przebadanego źródła.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-swierzonka.webp"
+  },
+  {
+    "id": "fasolka-chorizo",
+    "title": "Fasolka z chorizo",
+    "category": "Dania główne",
+    "portion": "",
+    "time": "Gotowanie: ok. 60 minut",
+    "description": "Aromatyczne, sycące danie z białą fasolą, chorizo, wieprzowiną i pomidorami.",
+    "ingredients": [
+      "200 g boczku wędzonego",
+      "200 g surowej karkówki",
+      "Ok. 200–250 g kiełbasy chorizo",
+      "2 puszki białej fasoli (po ok. 400 g)",
+      "750 ml przecieru pomidorowego",
+      "2 cebule",
+      "4 ząbki czosnku",
+      "Liść laurowy",
+      "Ziele angielskie",
+      "Sól, ostra papryka mielona i pieprz",
+      "1 łyżeczka kurkumy",
+      "Olej do smażenia",
+      "Ok. 1 l wody lub bulionu"
+    ],
+    "steps": [
+      "W garnku zeszklij cebulę z czosnkiem.",
+      "Dodaj pokrojony w kostkę boczek oraz karkówkę i podsmaż, aż mięso się zrumieni.",
+      "Dodaj pokrojoną w plastry kiełbasę chorizo i chwilę razem podsmaż.",
+      "Wlej przecier pomidorowy, dodaj liść laurowy, ziele angielskie, paprykę, kurkumę, sól i pieprz. Wymieszaj.",
+      "Dodaj odsączoną fasolę, zalej ok. 1 litrem wody lub bulionu i doprowadź do wrzenia.",
+      "Gotuj na małym ogniu ok. 60 minut, aby mięso zmiękło, w pełni się ugotowało, a smaki się połączyły.",
+      "W razie potrzeby dopraw do smaku."
+    ],
+    "tip": "",
+    "serving": "Podawaj ze świeżym pieczywem.",
+    "credit": "",
+    "image": "assets/photos/fasolka-chorizo.webp"
+  },
+  {
+    "id": "frytki-seler",
+    "title": "Frytki z selera",
+    "category": "Przekąski",
+    "portion": "",
+    "time": "Pieczenie: 20–30 minut + kilka godzin marynowania",
+    "description": "Prosta przekąska z piekarnika, z selera korzeniowego, oliwy i przypraw.",
+    "ingredients": [
+      "1 duży seler korzeniowy",
+      "Oliwa z oliwek",
+      "Sól",
+      "Przyprawa do ziemniaków",
+      "Majeranek"
+    ],
+    "steps": [
+      "Seler obierz i pokrój w słupki (frytki).",
+      "Skrop oliwą z oliwek.",
+      "W miseczce wymieszaj przyprawę do ziemniaków, sól i majeranek, a następnie obsyp równomiernie frytki.",
+      "Odstaw do lodówki na kilka godzin.",
+      "Nagrzej piekarnik do 180°C, rozłóż frytki na blasze wyłożonej papierem do pieczenia i piecz ok. 20–30 minut, od czasu do czasu mieszając, aby równomiernie się zarumieniły.",
+      "Podawaj z ketchupem lub dowolnym sosem."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/frytki-seler.webp"
+  },
+  {
+    "id": "golabki-pomidorowe",
+    "title": "Gołąbki tradycyjne w sosie pomidorowym",
+    "category": "Dania główne",
+    "portion": "",
+    "time": "Ok. 2 godz. 15 minut",
+    "description": "Klasyczne domowe gołąbki z farszem wieprzowo-ryżowym i kremowym sosem pomidorowym.",
+    "ingredients": [
+      "1 główka białej lub włoskiej kapusty",
+      "500 g mielonej wieprzowiny (np. łopatki)",
+      "100 g ryżu (½ szklanki)",
+      "2 cebule",
+      "2–3 łyżki oleju do smażenia",
+      "Sól i pieprz do smaku (farsz)",
+      "Rosół do duszenia gołąbków (do ok. ⅓ ich wysokości)",
+      "300 ml rosołu z gotowania gołąbków (sos)",
+      "2 łyżki koncentratu pomidorowego (ok. 60 g)",
+      "1 łyżka masła",
+      "1 łyżka mąki pszennej",
+      "2 łyżki śmietany 18%",
+      "Sól i pieprz do smaku (sos)",
+      "Szczypta cukru do smaku"
+    ],
+    "steps": [
+      "Wytnij głąb kapusty i sparz całą główkę we wrzątku. Stopniowo zdejmuj liście i zetnij zgrubienia.",
+      "Ryż ugotuj na sypko. Cebulę posiekaj i zeszklij na oleju. Dodaj mięso i chwilę podsmaż, przełóż do miski, dodaj ryż, przypraw solą i pieprzem i dokładnie wymieszaj. Od razu przejdź do dalszego przygotowania.",
+      "Na każdy liść kapusty nakładaj porcję farszu, zawiń boki do środka i zwiń ciasne gołąbki.",
+      "Dno garnka wyłóż pozostałymi liśćmi kapusty. Ułóż gołąbki, zalej rosołem do ok. ⅓ ich wysokości i przykryj.",
+      "Duś na małym ogniu ok. 90 minut, aż kapusta będzie miękka, a farsz dobrze ugotowany (co najmniej 71°C w środku).",
+      "Przygotuj sos: na maśle zasmaż mąkę, wlej ok. 300 ml gorącego rosołu z gotowania gołąbków, rozprowadź, dodaj koncentrat, dopraw solą, pieprzem i szczyptą cukru. Na koniec wmieszaj śmietanę. Podawaj gołąbki polane sosem."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/golabki-pomidorowe.webp"
+  },
+  {
+    "id": "sos-pieczarkowy",
+    "title": "Sos pieczarkowy – tradycyjny",
+    "category": "Sosy i dodatki",
+    "portion": "4 porcje",
+    "time": "Ok. 20–25 minut",
+    "description": "Klasyczny, domowy kremowy sos pieczarkowy. Poziom trudności: łatwy.",
+    "ingredients": [
+      "500 g pieczarek",
+      "1 cebula",
+      "2 łyżki masła lub oleju",
+      "1–2 łyżki mąki pszennej do zagęszczenia",
+      "200 ml śmietanki 30% (lub 18%)",
+      "400 ml bulionu lub wody",
+      "Sól do smaku",
+      "Pieprz czarny do smaku",
+      "Natka pietruszki lub koperek do podania"
+    ],
+    "steps": [
+      "Pieczarki oczyść i pokrój w plasterki lub ćwiartki, jeśli są większe.",
+      "Cebulę drobno posiekaj i zeszklij na maśle lub oleju w garnku.",
+      "Dodaj pieczarki i smaż na średnim ogniu ok. 8–10 minut, aż odparuje ich sok.",
+      "Posyp mąką, dokładnie wymieszaj i smaż ok. 1 minuty.",
+      "Wlej bulion lub wodę, mieszając, aby nie było grudek. Gotuj kilka minut, aż sos zgęstnieje.",
+      "Wlej śmietankę, dopraw solą i pieprzem. Na koniec posyp posiekaną natką pietruszki lub koperkiem."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/sos-pieczarkowy.webp"
+  },
+  {
+    "id": "gulasz-wegierski",
+    "title": "Gulasz węgierski",
+    "category": "Dania główne",
+    "portion": "",
+    "time": "Duszenie: ok. 60 minut",
+    "description": "Aromatyczny gulasz wieprzowy z trzema kolorami papryki i wędzoną papryką.",
+    "ingredients": [
+      "700 g mięsa wieprzowego (łopatka lub karkówka)",
+      "Po 1 papryce zielonej, czerwonej i żółtej",
+      "2 średnie cebule",
+      "1 łyżeczka papryki słodkiej wędzonej",
+      "Olej rzepakowy",
+      "Kilka ziaren ziela angielskiego",
+      "3 liście limonki kaffir (ew. 1 dodatkowy liść laurowy)",
+      "3 liście laurowe",
+      "Pieprz i sól",
+      "2 łyżeczki mąki ziemniaczanej",
+      "Woda do duszenia i mała ilość zimnej wody do rozmieszania mąki"
+    ],
+    "steps": [
+      "Pokrój mięso w kostkę i obsmaż na patelni.",
+      "Dopraw solą, pieprzem i papryką wędzoną.",
+      "Przełóż do garnka, zalej wodą.",
+      "Dodaj ziele angielskie, liście limonki i laurowe oraz podsmażoną na złoto cebulę pokrojoną w półksiężyce.",
+      "Duś ok. 30 minut i dodaj pokrojone w kostkę papryki.",
+      "Duś kolejne 30 minut lub do miękkości mięsa, dopraw do smaku i w razie potrzeby zagęść mąką ziemniaczaną wymieszaną z małą ilością zimnej wody."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/gulasz-wegierski.webp"
+  },
+  {
+    "id": "gulasz-wieprzowy",
+    "title": "Gulasz wieprzowy – tradycyjny",
+    "category": "Dania główne",
+    "portion": "4–6 porcji",
+    "time": "Duszenie: ok. 60–90 minut",
+    "description": "Klasyczny, domowy gulasz z soczystej wieprzowiny w sosie z cebulą i majerankiem. Poziom trudności: łatwy.",
+    "ingredients": [
+      "Ok. 1 kg łopatki wieprzowej lub karkówki",
+      "2–3 cebule",
+      "2–3 ząbki czosnku",
+      "2 łyżki mąki pszennej do zagęszczenia",
+      "2 łyżki koncentratu pomidorowego",
+      "2 liście laurowe",
+      "4–5 ziaren ziela angielskiego",
+      "1 łyżeczka majeranku",
+      "Sól do smaku",
+      "Pieprz czarny do smaku",
+      "2 łyżki oleju lub smalcu",
+      "Ok. 1–1,2 l wody lub bulionu"
+    ],
+    "steps": [
+      "Mięso pokrój w kostkę (ok. 3–4 cm), oprósz solą i pieprzem.",
+      "Na patelni lub w garnku rozgrzej olej lub smalec i obsmaż mięso partiami, aż się ładnie zarumieni.",
+      "Dodaj pokrojoną w pióra cebulę i smaż kilka minut, aż się zeszkli. Dodaj posiekany czosnek i krótko podsmaż.",
+      "Wlej wodę lub bulion, dodaj liście laurowe i ziele angielskie. Duś pod przykryciem na małym ogniu ok. 60–90 minut, aż mięso będzie miękkie.",
+      "Dodaj koncentrat pomidorowy i majeranek, wymieszaj i dopraw do smaku solą i pieprzem.",
+      "W razie potrzeby zagęść sos: wymieszaj mąkę z odrobiną zimnej wody, wlej do gulaszu, zagotuj i gotuj jeszcze 2–3 minuty."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/gulasz-wieprzowy.webp"
+  },
+  {
+    "id": "kotlet-mielony-niespodzianka",
+    "title": "Kotlet mielony z niespodzianką",
+    "category": "Dania główne",
+    "portion": "6 porcji",
+    "time": "Mrożenie farszu: min. 1–2 godziny",
+    "description": "Soczyste kotlety z aromatycznym farszem pieczarkowym.",
+    "ingredients": [
+      "1 kg mięsa mielonego z szynki",
+      "1 jajko",
+      "1 łyżka bułki tartej",
+      "Sól i pieprz (kotlety)",
+      "½ kostki masła (farsz)",
+      "5 pieczarek",
+      "1 cebula",
+      "Sól i pieprz (farsz)",
+      "Tłuszcz do smażenia"
+    ],
+    "steps": [
+      "Przygotuj farsz: na maśle podsmaż posiekane pieczarki i cebulę, dopraw solą i pieprzem. Smaż do miękkości, a następnie szybko wystudź.",
+      "Z przygotowanego farszu uformuj małe porcje i włóż je do foremek (np. silikonowych na lód). Wstaw do zamrażarki na minimum 1–2 godziny, aż farsz stwardnieje.",
+      "Do mięsa mielonego dodaj jajko, bułkę tartą, sól i pieprz. Dokładnie wymieszaj.",
+      "Na dłoni spłaszcz porcję mięsa, na środku umieść zamrożony farsz, zamknij kotlet, formując owalny kształt.",
+      "Smaż kotlety na rozgrzanym tłuszczu z obu stron na złoty kolor, następnie dosmaż na mniejszym ogniu lub dopiecz, aż nadzienie będzie gorące, a mięso i najchłodniejsze miejsce w środku osiągną co najmniej 74°C."
+    ],
+    "tip": "Zamrożony farsz ułatwia formowanie kotletów i zapobiega wypływaniu nadzienia podczas smażenia. Ze względu na zamrożone nadzienie sprawdź temperaturę w środku termometrem.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/kotlet-mielony-niespodzianka.webp"
   }
 ];

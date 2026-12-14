@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1007 | 58 przepisów
+Wersja 1008 | 72 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -66,3 +66,8 @@ AKTUALIZACJA v1007 (z v1006)
 Rozpakuj paczkę aktualizacji do katalogu głównego działającej aplikacji v1006, nadpisz zmienione pliki, zachowując pozostałe. Dodano 14 nowych przepisów (łącznie 58); brak duplikatów w stosunku do 44 wcześniejszych. Nowe kategorie: Sałatki i Dania z PRL-u. Makaron z makiem znajduje się w kategorii Wigilia.
 W smalcu z fasoli usunięto powtórzenie dodawania cebuli; doprecyzowano przygotowanie i przechowywanie potraw. W tatarze dodano bezpieczniejszy wariant z obróbką mięsa oraz zalecenie pasteryzowanych jaj przy płynnym żółtku.
 Źródła wskazówek bezpieczeństwa: https://www.foodsafety.gov/people-at-risk ; https://www.fda.gov/media/82227/download ; https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food
+
+
+AKTUALIZACJA v1008 (z v1007)
+Rozpakuj paczkę aktualizacji do katalogu głównego istniejącej aplikacji v1007 i nadpisz zmienione pliki. Nie usuwaj pozostałych. Dodano 14 nowych przepisów (łącznie 72), w tym 7 dań z PRL-u. Nowa kategoria: Sosy i dodatki. Fasolka z chorizo oraz oba gulasze stanowią odrębne przepisy.
+Uzupełniono brakujące składniki występujące w krokach, poprawiono oczywiste literówki i doprecyzowano bezpieczną obróbkę termiczną, m.in. kotletów z zamrożonym farszem, potraw jajecznych i drobiu. Źródło: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
