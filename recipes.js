@@ -1389,5 +1389,438 @@ window.RECIPES = [
     "serving": "Podawaj na kromkach świeżego chleba wiejskiego, szczególnie podczas wieczerzy wigilijnej.",
     "credit": "",
     "image": "assets/photos/wigilia-tatar-sledz.webp"
+  },
+  {
+    "id": "salatka-ziemniaczana",
+    "title": "Sałatka ziemniaczana z ogórkiem i rzodkiewką",
+    "category": "Sałatki",
+    "portion": "",
+    "time": "",
+    "description": "Pyszna, wiosenna sałatka z młodych ziemniaków i kremowym dipem czosnkowym.",
+    "ingredients": [
+      "500 g ziemniaków",
+      "2 pęczki rzodkiewek",
+      "1 świeży ogórek",
+      "5 ogórków konserwowych",
+      "2 ząbki czosnku (do sałatki)",
+      "Pęczek szczypiorku",
+      "Pęczek koperku",
+      "Kilka gałązek natki pietruszki",
+      "Sól i pieprz do smaku",
+      "4 łyżki majonezu (dip)",
+      "100 ml jogurtu naturalnego (dip)",
+      "3 ząbki czosnku (dip)",
+      "Sok z połowy cytryny (dip)",
+      "1 łyżeczka soli (dip)",
+      "1 łyżeczka cukru (dip)",
+      "½ łyżeczki pieprzu (dip)"
+    ],
+    "steps": [
+      "Ziemniaki ugotuj, ostudź i pokrój w kostkę.",
+      "Rzodkiewki pokrój w plasterki lub półplasterki.",
+      "Dwa ząbki czosnku pokrój w cienkie plasterki.",
+      "Świeży ogórek i ogórki konserwowe pokrój w drobną kostkę.",
+      "Szczypiorek, koperek i natkę pietruszki posiekaj.",
+      "Przeciśnij trzy ząbki czosnku przeznaczone na dip przez praskę i wymieszaj z majonezem, jogurtem, sokiem z cytryny, solą, cukrem i pieprzem.",
+      "Dodaj dip do pokrojonych składników i wymieszaj."
+    ],
+    "tip": "Przechowuj w lodówce (0–4°C), nie pozostawiaj poza chłodzeniem dłużej niż 2 godziny.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/salatka-ziemniaczana.webp"
+  },
+  {
+    "id": "smalec-fasola",
+    "title": "Smalec z fasoli",
+    "category": "Kanapki i pasty",
+    "portion": "Ok. 6–8 porcji",
+    "time": "",
+    "description": "Pyszna roślinna alternatywa dla tradycyjnego smalcu.",
+    "ingredients": [
+      "Ok. 400 g białej fasoli z puszki po odsączeniu",
+      "2 małe cebule",
+      "2 liście laurowe",
+      "3 ziarna ziela angielskiego",
+      "1 łyżeczka majeranku",
+      "1 łyżka sosu sojowego",
+      "Sól i pieprz do smaku",
+      "Olej do smażenia"
+    ],
+    "steps": [
+      "Cebulę posiekaj i podsmaż na oleju, aż się zeszkli.",
+      "Dodaj liście laurowe i ziele angielskie. Smaż, aż cebula nabierze złocistego koloru, następnie usuń liście i całe ziarna przypraw.",
+      "Fasolę odcedź, przepłucz i zblenduj na gładką masę, dodając odrobinę wody.",
+      "Do masy dodaj podsmażoną cebulę, sos sojowy oraz majeranek.",
+      "Dopraw solą i pieprzem, dokładnie wymieszaj.",
+      "Schłodź gotową pastę w lodówce."
+    ],
+    "tip": "",
+    "serving": "Najlepiej smakuje z kiszonym ogórkiem i świeżym pieczywem.",
+    "credit": "",
+    "image": "assets/photos/smalec-fasola.webp"
+  },
+  {
+    "id": "smalec-wiejski",
+    "title": "Wiejski smalczyk z cebulką",
+    "category": "Kanapki i pasty",
+    "portion": "",
+    "time": "",
+    "description": "Tradycyjny wiejski smalczyk, który kojarzy się z dzieciństwem.",
+    "ingredients": [
+      "Ok. 500 g słoniny wieprzowej",
+      "Ok. 200 g kiełbasy wiejskiej",
+      "Ok. 150 g podgardla wędzonego",
+      "1 duża cebula",
+      "Sól",
+      "Pieprz"
+    ],
+    "steps": [
+      "Słoninę zmiel na drobnym oczku i powoli wytapiaj, aż powstaną skwarki.",
+      "Podgardle i kiełbasę pokrój w drobną kostkę i podsmaż do pełnego ugotowania.",
+      "Cebulę pokrój w kostkę i smaż na złoty kolor.",
+      "Połącz wytopioną słoninę, skwarki, podsmażone podgardle i kiełbasę oraz cebulę.",
+      "Dopraw solą i pieprzem, dokładnie wymieszaj.",
+      "Przelej ostrożnie do czystych, odpornych na temperaturę małych pojemników, szybko schłodź i wstaw do lodówki."
+    ],
+    "tip": "Smalec z mięsem i cebulą nie jest trwałą konserwą. Przechowuj w 0–4°C, zużyj w ciągu 3–4 dni od przygotowania lub zamroź.",
+    "serving": "Ze świeżym pieczywem, ogórkiem kiszonym i szczypiorkiem.",
+    "credit": "",
+    "image": "assets/photos/smalec-wiejski.webp"
+  },
+  {
+    "id": "tatar-wolowy-kromka",
+    "title": "Tatar wołowy z jajkiem w koszulce",
+    "category": "Kanapki i pasty",
+    "portion": "Ok. 4 porcje",
+    "time": "",
+    "description": "Grzanki z wołowiną, korniszonami i jajkiem w koszulce. W tradycyjnym wariancie mięso jest surowe, co niesie ryzyko zakażeń pokarmowych.",
+    "ingredients": [
+      "400 g świeżej wołowiny przeznaczonej na tatar (np. polędwica)",
+      "4 jajka (pasteryzowane, jeśli żółtko ma pozostać płynne)",
+      "1 mała cebula",
+      "4–5 korniszonów",
+      "1 łyżeczka musztardy delikatesowej lub Dijon",
+      "1 łyżka sosu worcesterskiego",
+      "1 łyżka oliwy z oliwek",
+      "Sól i świeżo mielony pieprz",
+      "Świeży szczypiorek lub natka pietruszki",
+      "4 kromki pieczywa (np. wiejskiego albo na zakwasie)",
+      "1–2 łyżki octu (do gotowania jajek)"
+    ],
+    "steps": [
+      "Wołowinę posiekaj drobno czystym nożem (lub zmiel tuż przed podaniem). Bezpieczniejszy wariant: po posiekaniu usmaż do minimum 71°C wewnątrz i użyj czystych przyborów. W tradycyjnej wersji surowej używaj tylko mięsa przeznaczonego do takiego spożycia, przechowuj je w lodówce do ostatniej chwili; nie eliminuje to całkowicie ryzyka.",
+      "Cebulę i korniszony drobno posiekaj. Dodaj do mięsa wraz z musztardą, sosem worcesterskim i oliwą. Dopraw solą i pieprzem, wymieszaj.",
+      "Zagotuj wodę z 1–2 łyżkami octu. Zmniejsz ogień, aby woda delikatnie drgała. Zamieszaj i wbij jajko; pasteryzowane jajko gotuj ok. 3–4 minut, aby białko się ścięło. Przy zwykłych jajkach gotuj do ścięcia również żółtka. Wyjmij łyżką cedzakową, odsącz i powtórz dla pozostałych jajek.",
+      "Pieczywo opiecz na suchej patelni lub w tosterze do zarumienienia.",
+      "Na kromkach rozłóż wołowinę, ułóż jajko w koszulce, posyp szczypiorkiem lub natką i od razu podawaj."
+    ],
+    "tip": "Surową wołowinę i niedogotowane jajka powinny omijać zwłaszcza dzieci, osoby w ciąży, seniorzy i osoby z osłabioną odpornością. Najbezpieczniej wybrać wariant po obróbce termicznej. Zamiast korniszonów można użyć ogórków kiszonych, kaparów lub marynowanych pieczarek.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/tatar-wolowy-kromka.webp"
+  },
+  {
+    "id": "wegeburger-bulgur",
+    "title": "Wegeburger z kaszy bulgur",
+    "category": "Dania główne",
+    "portion": "",
+    "time": "Pieczenie: ok. 20 minut",
+    "description": "Aromatyczny, sycący burger z kaszy bulgur, kiszonej kapusty i grzybów.",
+    "ingredients": [
+      "100 g kaszy bulgur",
+      "250 g kapusty kiszonej",
+      "Garść suszonych grzybów",
+      "1 cebula",
+      "2 ząbki czosnku",
+      "2 liście laurowe",
+      "Kilka ziaren ziela angielskiego",
+      "2 jajka",
+      "Olej do smażenia",
+      "Sól i pieprz",
+      "Bułki i ulubione dodatki do podania"
+    ],
+    "steps": [
+      "Namocz grzyby przez kilka godzin w lodówce. Opłucz je i zachowaj wodę z moczenia, przecedzoną przez gęste sito.",
+      "Zalej tą wodą kapustę, dodaj liście laurowe, ziele angielskie, przyprawy i pokrojone w drobną kostkę grzyby.",
+      "Gotuj do miękkości ok. 40 minut. Jeśli jest mało wody, dolej, aby nie przypalić kapusty. Usuń liście laurowe i ziarna ziela, odcedź nadmiar płynu.",
+      "Ugotuj kaszę bulgur według instrukcji na opakowaniu.",
+      "Cebulę i czosnek pokrój w drobną kostkę i podsmaż na oleju na złoty kolor.",
+      "Kapustę pokrój drobno, dodaj jajka i przygotowane składniki. Wszystko dokładnie wymieszaj.",
+      "Formuj burgery na papierze do pieczenia i piecz w 180°C przez ok. 20 minut, aż będą upieczone i zwarte."
+    ],
+    "tip": "Używaj wyłącznie grzybów o pewnej identyfikacji.",
+    "serving": "Podawaj w bułce z ulubionymi dodatkami, np. sałatą, serem, pomidorem i sosem.",
+    "credit": "",
+    "image": "assets/photos/wegeburger-bulgur.webp"
+  },
+  {
+    "id": "zapiekanki-bagietka",
+    "title": "Domowe zapiekanki na bagietce",
+    "category": "Przekąski",
+    "portion": "4 zapiekanki",
+    "time": "Zapiekanie: 8–12 minut",
+    "description": "Chrupiące, z szynką, pieczarkami i dużą ilością sera.",
+    "ingredients": [
+      "2 gotowe bagietki",
+      "300 g pieczarek",
+      "150 g szynki",
+      "200 g żółtego sera",
+      "1 cebula",
+      "1 łyżka masła",
+      "Sól i pieprz",
+      "Ketchup",
+      "Garść rukoli"
+    ],
+    "steps": [
+      "Pieczarki pokrój w kostkę, cebulę drobno posiekaj.",
+      "Na maśle zeszklij cebulę, dodaj pieczarki i smaż do odparowania wody. Dopraw solą i pieprzem.",
+      "Bagietki przekrój wzdłuż na pół. Ułóż szynkę i pieczarki.",
+      "Obficie posyp startym żółtym serem.",
+      "Zapiekaj w 200°C przez 8–12 minut, aż ser się roztopi, a pieczywo będzie chrupiące.",
+      "Udekoruj rukolą i polej ketchupem."
+    ],
+    "tip": "Rukolę dodaj dopiero po upieczeniu.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/zapiekanki-bagietka.webp"
+  },
+  {
+    "id": "prl-awanturka",
+    "title": "Awanturka w stylu PRL",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 15 minut",
+    "description": "Prosta, klasyczna pasta z twarogu i szprotek, jak dawniej!",
+    "ingredients": [
+      "250 g twarogu półtłustego",
+      "1 puszka szprotek w oleju (ok. 150 g)",
+      "1 ogórek kiszony",
+      "2 łyżki majonezu",
+      "1 łyżeczka musztardy (np. sarepskiej)",
+      "Szczypiorek",
+      "Sól i pieprz do smaku",
+      "Rzodkiewka do dekoracji",
+      "Prażona cebulka do dekoracji",
+      "Chleb do podania"
+    ],
+    "steps": [
+      "W dużej misce rozgnieć twaróg widelcem, aby był puszysty i gładki.",
+      "Dodaj szprotki razem z odrobiną oleju, pokrojony w drobną kostkę ogórek kiszony, majonez i musztardę.",
+      "Dokładnie wymieszaj, dopraw solą i pieprzem do smaku.",
+      "Posmaruj kromki chleba pastą, udekoruj rzodkiewką, posyp prażoną cebulką i szczypiorkiem."
+    ],
+    "tip": "Przechowuj w lodówce (0–4°C), nie pozostawiaj poza chłodzeniem dłużej niż 2 godziny.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-awanturka.webp"
+  },
+  {
+    "id": "prl-blok-czekoladowy",
+    "title": "Blok czekoladowy – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 20 minut + chłodzenie przez noc",
+    "description": "Kultowy blok czekoladowy z mleka w proszku i herbatników, bez pieczenia.",
+    "ingredients": [
+      "400 g pełnego mleka w proszku",
+      "200 g masła",
+      "150 g cukru",
+      "100 ml wody",
+      "4–5 łyżek kakao",
+      "200 g herbatników"
+    ],
+    "steps": [
+      "Herbatniki połam na kawałki.",
+      "Masło, wodę, cukier i kakao podgrzewaj na małym ogniu, aż składniki się połączą.",
+      "Zdejmij z ognia, lekko przestudź i stopniowo wmieszaj mleko w proszku.",
+      "Dodaj herbatniki i wymieszaj.",
+      "Przełóż do keksówki wyłożonej papierem do pieczenia i wyrównaj.",
+      "Schładzaj w lodówce przez noc. Podawaj pokrojony w plastry."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-blok-czekoladowy.webp"
+  },
+  {
+    "id": "prl-fasolka-bretonsku",
+    "title": "Tradycyjna fasolka po bretońsku – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "",
+    "description": "Kultowe, sycące danie z białej fasoli, kiełbasy i boczku w sosie pomidorowym.",
+    "ingredients": [
+      "500 g suchej białej fasoli",
+      "300 g kiełbasy (np. śląskiej)",
+      "200 g boczku wędzonego",
+      "2–3 cebule",
+      "2 ząbki czosnku",
+      "2 łyżki koncentratu pomidorowego",
+      "1 liść laurowy",
+      "3–4 ziarna ziela angielskiego",
+      "Szczypta majeranku",
+      "Sól i pieprz do smaku"
+    ],
+    "steps": [
+      "Fasolę zalej zimną wodą i odstaw na noc. Odcedź, zalej świeżą wodą, doprowadź do pełnego wrzenia i gotuj we wrzątku przez co najmniej 30 minut, a następnie do miękkości (łącznie ok. 60–90 minut lub dłużej).",
+      "Boczek pokrój w kostkę i wytapiaj w garnku, aż się zrumieni.",
+      "Dodaj pokrojoną kiełbasę, posiekaną cebulę i czosnek. Smaż kilka minut.",
+      "Dołóż ugotowaną fasolę z częścią wywaru, koncentrat pomidorowy, liść laurowy, ziele angielskie i majeranek.",
+      "Duś na małym ogniu ok. 20–30 minut, aż smaki się połączą. Dopraw solą i pieprzem."
+    ],
+    "tip": "",
+    "serving": "Podawaj na gorąco z pieczywem.",
+    "credit": "",
+    "image": "assets/photos/prl-fasolka-bretonsku.webp"
+  },
+  {
+    "id": "prl-flaczki-skora-kurczaka",
+    "title": "Skóra z kurczaka à la flaczki – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 60 minut",
+    "description": "Aromatyczna zupa na rosole, ze skórkami z kurczaka pokrojonymi jak flaczki.",
+    "ingredients": [
+      "Ok. 400 g skóry z kurczaka (z uda lub tuszki)",
+      "1,5 l rosołu drobiowego lub z kostki",
+      "1 marchewka",
+      "Kawałek selera",
+      "Kawałek korzenia pietruszki",
+      "1 cebula",
+      "2 łyżki mąki",
+      "1 łyżka masła lub oleju",
+      "1 łyżka majeranku",
+      "Sól i pieprz",
+      "Ziele angielskie i liść laurowy",
+      "Szczypta imbiru (opcjonalnie)"
+    ],
+    "steps": [
+      "Skórę z kurczaka oczyść bez płukania pod bieżącą wodą i pokrój w cienkie paski (ok. 0,5–1 cm). Po kontakcie z surowym drobiem umyj ręce i przybory.",
+      "Warzywa obierz i zetrzyj na grubych oczkach tarki; cebulę posiekaj.",
+      "Rosół zagotuj z liściem laurowym i zielem angielskim. Dodaj skórki i warzywa. Gotuj na małym ogniu ok. 40 minut, aż skórki będą miękkie i w pełni ugotowane.",
+      "Na maśle przygotuj jasną zasmażkę z mąki, rozprowadź kilkoma łyżkami rosołu i wlej do zupy, mieszając.",
+      "Dopraw majerankiem, solą, pieprzem i szczyptą imbiru. Zagotuj jeszcze przez kilka minut."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-flaczki-skora-kurczaka.webp"
+  },
+  {
+    "id": "prl-zimne-nozki",
+    "title": "Zimne nóżki – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "",
+    "time": "Ok. 5 godzin + chłodzenie przez noc",
+    "description": "Tradycyjna galareta wieprzowa z naturalnie tężejącego wywaru.",
+    "ingredients": [
+      "3 nóżki wieprzowe",
+      "1 golonka wieprzowa",
+      "2 marchewki",
+      "1 korzeń pietruszki",
+      "Kawałek selera",
+      "1 cebula",
+      "4 ząbki czosnku",
+      "3 liście laurowe",
+      "5 ziaren ziela angielskiego",
+      "Sól i pieprz",
+      "Woda",
+      "Ocet do podania"
+    ],
+    "steps": [
+      "Nóżki i golonkę dokładnie oczyść, włóż do garnka i zalej zimną wodą, aby przykryła mięso.",
+      "Zagotuj, zbierz szumowiny, dodaj liście laurowe, ziele angielskie i pieprz. Gotuj powoli ok. 4 godzin.",
+      "W ostatniej godzinie gotowania dodaj włoszczyznę i cebulę.",
+      "Wyjmij mięso, usuń kości i pokrój. Wywar przecedź, dodaj czosnek i dopraw solą oraz pieprzem.",
+      "W małych miseczkach ułóż marchewkę i mięso, zalej wywarem.",
+      "Szybko schłodź, wstaw do lodówki w ciągu 2 godzin i pozostaw na noc do stężenia."
+    ],
+    "tip": "Przechowuj w 0–4°C do 3–4 dni od ugotowania.",
+    "serving": "Podawaj z octem.",
+    "credit": "",
+    "image": "assets/photos/prl-zimne-nozki.webp"
+  },
+  {
+    "id": "prl-hotdog-pieczarki",
+    "title": "Hot-dog – smak PRL-u (bułka z pieczarkami)",
+    "category": "Dania z PRL-u",
+    "portion": "4 sztuki",
+    "time": "Ok. 25 minut",
+    "description": "Kultowa wydrążona bułka z gorącym pieczarkowym farszem.",
+    "ingredients": [
+      "4 podłużne bułki",
+      "500 g pieczarek",
+      "1 duża cebula",
+      "2 łyżki masła",
+      "1 łyżeczka majeranku",
+      "Sól i pieprz"
+    ],
+    "steps": [
+      "Pieczarki oczyść i drobno pokrój. Cebulę pokrój w kostkę.",
+      "Na maśle zeszklij cebulę, dodaj pieczarki i smaż, aż nadmiar wody odparuje.",
+      "Dopraw solą, pieprzem i majerankiem.",
+      "Odetnij końce bułek i ostrożnie wydrąż środek.",
+      "Napełnij bułki farszem i zapiekaj przez 5 minut w temperaturze 180°C.",
+      "Podawaj na gorąco."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/prl-hotdog-pieczarki.webp"
+  },
+  {
+    "id": "prl-jajka-majonez",
+    "title": "Jajka w majonezie – smak PRL-u",
+    "category": "Dania z PRL-u",
+    "portion": "6 porcji",
+    "time": "",
+    "description": "Klasyczna przystawka z dawnych stołów, domowych przyjęć i barów mlecznych.",
+    "ingredients": [
+      "6 jajek (rozmiar M)",
+      "4–5 łyżek majonezu (klasycznego lub domowego z pasteryzowanych jaj)",
+      "1 łyżeczka musztardy sarepskiej",
+      "Sól i pieprz do smaku",
+      "Szczypiorek lub dymka do posypania",
+      "Słodka papryka do dekoracji (opcjonalnie)"
+    ],
+    "steps": [
+      "Jajka ugotuj na twardo (ok. 8–10 minut), ostudź, obierz i przekrój na połówki.",
+      "Majonez wymieszaj z musztardą, dopraw solą i pieprzem.",
+      "Połówki jajek ułóż na talerzu, na każdą nałóż porcję sosu.",
+      "Posyp szczypiorkiem i odrobiną słodkiej papryki."
+    ],
+    "tip": "Przechowuj w lodówce (0–4°C), nie pozostawiaj poza chłodzeniem dłużej niż 2 godziny.",
+    "serving": "Podawaj schłodzone jako przystawkę na każdą okazję.",
+    "credit": "",
+    "image": "assets/photos/prl-jajka-majonez.webp"
+  },
+  {
+    "id": "wigilia-makaron-mak",
+    "title": "Wigilijny makaron z makiem i rodzynkami – smak PRL-u",
+    "category": "Wigilia",
+    "portion": "",
+    "time": "Ok. 60 minut",
+    "description": "Tradycyjne wigilijne danie z makiem, miodem i rodzynkami.",
+    "ingredients": [
+      "300 g makaronu (łazanki lub krajanka)",
+      "200 g niebieskiego maku",
+      "100 g rodzynek",
+      "4 łyżki miodu",
+      "2 łyżki masła",
+      "Szczypta soli",
+      "Woda"
+    ],
+    "steps": [
+      "Mak opłucz, zalej wodą i gotuj na małym ogniu około 30 minut.",
+      "Odcedź mak na gęstym sicie i zmiel dwukrotnie.",
+      "Rodzynki zalej wrzątkiem na 10 minut, następnie odcedź.",
+      "Rozpuść masło, dodaj mak, miód i rodzynki. Wymieszaj i krótko podgrzej.",
+      "Ugotuj makaron w osolonej wodzie i odcedź.",
+      "Połącz makaron z masą makową. Podawaj na ciepło lub zimno."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/wigilia-makaron-mak.webp"
   }
 ];

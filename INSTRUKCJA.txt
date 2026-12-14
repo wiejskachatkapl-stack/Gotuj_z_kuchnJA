@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1006 | 44 przepisy
+Wersja 1007 | 58 przepisów
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -60,3 +60,9 @@ https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety
 https://www.gov.pl/web/rolnictwo/badanie-na-obecnosc-wlosni-miesa-przeznaczonego-na-uzytek-wlasny--bezplatne
 USDA FSIS – wytyczne dla produktów dojrzewających: FSIS-GD-2023-0002.
 Kolejne wydania: przekazujemy wyłącznie paczki aktualizacyjne zawierające zmienione lub nowe pliki, nie powielamy całej aplikacji.
+
+
+AKTUALIZACJA v1007 (z v1006)
+Rozpakuj paczkę aktualizacji do katalogu głównego działającej aplikacji v1006, nadpisz zmienione pliki, zachowując pozostałe. Dodano 14 nowych przepisów (łącznie 58); brak duplikatów w stosunku do 44 wcześniejszych. Nowe kategorie: Sałatki i Dania z PRL-u. Makaron z makiem znajduje się w kategorii Wigilia.
+W smalcu z fasoli usunięto powtórzenie dodawania cebuli; doprecyzowano przygotowanie i przechowywanie potraw. W tatarze dodano bezpieczniejszy wariant z obróbką mięsa oraz zalecenie pasteryzowanych jaj przy płynnym żółtku.
+Źródła wskazówek bezpieczeństwa: https://www.foodsafety.gov/people-at-risk ; https://www.fda.gov/media/82227/download ; https://www.fda.gov/food/chemical-contaminants-pesticides/natural-toxins-food
