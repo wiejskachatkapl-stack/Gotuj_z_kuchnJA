@@ -24,3 +24,12 @@
 @media(max-width:520px){.hero{min-height:218px;grid-template-columns:minmax(0,1fr) 44%}.hero-portrait img{width:127%;height:calc(100% + 22px);right:-5px}.hero h1{font-size:clamp(28px,7vw,37px)}.hero-text{padding-left:14px;z-index:4}.hero-sub{font-size:17px}.hero-tag{font-size:9px}.featured-heading h2{font-size:23px}.featured-open{grid-template-columns:1fr}.featured-open>img{height:185px;min-height:0}.featured-text{padding:15px 16px 18px}.featured-text h3{font-size:26px}.featured-text p{font-size:14px}.featured-section{margin-top:20px}}
 
 #shoppingList .check span{flex:1;min-width:0}.shopping-amount{display:block;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+
+
+/* Potwierdzenie zakupów w oknie przepisu (nad warstwą dialogu). */
+#detailNotice{position:fixed;bottom:max(24px,env(safe-area-inset-bottom));left:50%;width:max-content;max-width:calc(100vw - 32px);transform:translate(-50%,12px);z-index:10;display:flex;align-items:center;gap:10px;background:var(--forest);color:var(--paper);border:2px solid var(--gold);border-radius:12px;box-shadow:0 8px 28px #17291e55;padding:12px 18px;font-weight:700;font-size:15px;line-height:1.35;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s}
+#detailNotice.visible{opacity:1;transform:translate(-50%,0)}
+#detailNotice .notice-check{flex:0 0 26px;width:26px;height:26px;display:grid;place-items:center;background:var(--gold);color:var(--forest);border-radius:50%;font-size:17px;font-weight:900}
+#addSelectedShopping:disabled{opacity:.5;cursor:default}
+@media (max-width:520px){#detailNotice{padding:11px 14px;font-size:14px}}
+@media print{#detailNotice{display:none!important}}

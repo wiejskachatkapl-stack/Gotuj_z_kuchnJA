@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1011 | 94 przepisy
+Wersja 1013 | 94 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -85,3 +85,11 @@ Rozpakuj paczkę aktualizacji do katalogu głównego wersji v1009 i nadpisz plik
 
 AKTUALIZACJA v1011 (z v1010)
 Zaznaczenie składnika dodaje go do listy zakupów bez przekreślania tekstu. Odznaczenie odejmuje jego ilość. Dodaj wszystkie do zakupów nie dodaje ponownie już zaznaczonych składników. Zakupy grupują wspólne produkty, sumują zgodne ilości (kg/dkg/g, l/ml, sztuki i jednakowe miary), zachowują zakresy oraz osobne miary, których nie da się pewnie przeliczyć. Jeśli ilość zależy od przepisu, nie jest zgadywana. Usunięcie pozycji X lub przez Usuń odhaczone usuwa też zaznaczenia źródłowe. Usunięcie składników z poziomu przepisu odejmuje tylko jego wkład. Stare listy zakupów, notatki, ulubione i kroki zachowano; dawne odhaczenia bez jednoznacznego powiązania z listą zakupów są resetowane, ponieważ wcześniej oznaczały przygotowane składniki. Kopie JSON z wcześniejszej wersji są nadal importowane. Wgraj pliki na v1010 bez kasowania danych.
+
+
+AKTUALIZACJA v1012 (z v1011)
+Usunięto przycisk Dodaj wszystkie do zakupów. Składniki z przepisu trafiają na listę wyłącznie po indywidualnym zaznaczeniu, a ich odznaczenie usuwa wkład tego przepisu. Dotychczasowa lista zakupów, przepisy, sumowanie produktów, usuwanie zaznaczeń po usunięciu produktu i ręczne dodawanie zakupów pozostają bez zmian. Wgraj pliki na v1011 bez kasowania danych.
+
+
+AKTUALIZACJA v1013 (z v1012)
+Najpierw zaznacz wybrane składniki, następnie naciśnij Dodaj do listy zakupów. Dopiero potwierdzenie przenosi wybrane, jeszcze niedodane składniki na listę i wyświetla na 2,5 sekundy zielono-złoty baner Dodano do listy zakupów. Zaznaczone składniki będące już na liście nie są powielane, a ich odznaczenie odejmuje ilość. Usuwanie produktów z zakupów odznacza ich składniki w przepisach. Niepotwierdzone wybory są zachowane tylko w bieżącej sesji aplikacji, a potwierdzone zakupy zapisują się jak wcześniej. Wszystkie 94 przepisy oraz dotychczasowe dane pozostają bez zmian.
