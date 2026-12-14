@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1010 | 94 przepisy
+Wersja 1011 | 94 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -81,3 +81,7 @@ Doprecyzowano składniki i kroki, m.in. dodanie zakwasu do zalewajki, śmietanki
 
 AKTUALIZACJA v1010 (z v1009)
 Rozpakuj paczkę aktualizacji do katalogu głównego wersji v1009 i nadpisz pliki. Nie usuwaj pozostałych. Dodano 2 przepisy w nowej kategorii Air Fryer (łącznie 94 przepisy, 16 kategorii): Corn Dog i pieczony łosoś. Naleśniki keto z serkiem waniliowym były już w katalogu – zachowano istniejący przepis bez zmian. Czas pieczenia i temperatura zgodne z planszami. Doprecyzowano dopiekanie w razie potrzeby.
+
+
+AKTUALIZACJA v1011 (z v1010)
+Zaznaczenie składnika dodaje go do listy zakupów bez przekreślania tekstu. Odznaczenie odejmuje jego ilość. Dodaj wszystkie do zakupów nie dodaje ponownie już zaznaczonych składników. Zakupy grupują wspólne produkty, sumują zgodne ilości (kg/dkg/g, l/ml, sztuki i jednakowe miary), zachowują zakresy oraz osobne miary, których nie da się pewnie przeliczyć. Jeśli ilość zależy od przepisu, nie jest zgadywana. Usunięcie pozycji X lub przez Usuń odhaczone usuwa też zaznaczenia źródłowe. Usunięcie składników z poziomu przepisu odejmuje tylko jego wkład. Stare listy zakupów, notatki, ulubione i kroki zachowano; dawne odhaczenia bez jednoznacznego powiązania z listą zakupów są resetowane, ponieważ wcześniej oznaczały przygotowane składniki. Kopie JSON z wcześniejszej wersji są nadal importowane. Wgraj pliki na v1010 bez kasowania danych.
