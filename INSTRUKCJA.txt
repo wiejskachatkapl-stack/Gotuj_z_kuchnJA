@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1013 | 94 przepisy
+Wersja 1014 | 103 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski, Air Fryer.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski, Air Fryer, Lidlomix.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -93,3 +93,7 @@ Usunięto przycisk Dodaj wszystkie do zakupów. Składniki z przepisu trafiają 
 
 AKTUALIZACJA v1013 (z v1012)
 Najpierw zaznacz wybrane składniki, następnie naciśnij Dodaj do listy zakupów. Dopiero potwierdzenie przenosi wybrane, jeszcze niedodane składniki na listę i wyświetla na 2,5 sekundy zielono-złoty baner Dodano do listy zakupów. Zaznaczone składniki będące już na liście nie są powielane, a ich odznaczenie odejmuje ilość. Usuwanie produktów z zakupów odznacza ich składniki w przepisach. Niepotwierdzone wybory są zachowane tylko w bieżącej sesji aplikacji, a potwierdzone zakupy zapisują się jak wcześniej. Wszystkie 94 przepisy oraz dotychczasowe dane pozostają bez zmian.
+
+
+AKTUALIZACJA v1014 (z v1013)
+Rozpakuj paczkę do katalogu głównego działającej aplikacji v1013, nadpisz pliki i zachowaj wszystkie pozostałe. Dodano 9 standardowych kart przepisów (103 przepisy, 17 kategorii): 7 w Air Fryer, 2 w nowej kategorii Lidlomix. Miniatury wycięto z dostarczonych plansz. Zachowano ustawienia urządzeń, czasy oraz ostrzeżenia z plansz. Mirin i pieprz ze skrzydełek zapisano w łącznych ilościach, dodano olej do podsmażenia cebuli w kotletach mielonych. Liczby porcji nie zgadywano, jeśli brakowało jej na planszy. Wygląd, zapisane dane, lista zakupów i standardowy tryb przygotowania bez zmian. Nie wprowadzono osobnych prototypów gotowania krok po kroku.
