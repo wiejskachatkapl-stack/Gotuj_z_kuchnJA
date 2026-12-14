@@ -1,6 +1,6 @@
 'use strict';
 const recipes=window.RECIPES, $=id=>document.getElementById(id), key='kuchnJA-v1';
-const cats=['Śniadania','Kanapki i pasty','Dania główne','Naleśniki i placki','Przekąski'];
+const cats=['Śniadania','Kanapki i pasty','Dania główne','Naleśniki i placki','Przekąski','Pieczywo','Ciasta i desery','Domowe wędliny'];
 const safe=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const norm=x=>String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l');
 const blank=()=>({fav:[],shopping:[],notes:{},checks:{},steps:{}});
@@ -11,15 +11,15 @@ const save=()=>{try{localStorage.setItem(key,JSON.stringify(db))}catch{toast('Ni
 function toast(s){$('toast').textContent=s;$('toast').classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('visible'),2300)}
 function nav(v,cat=''){const goCats=v==='categories';view=goCats?'home':v;category=cat;$('query').value='';render();if(goCats){$('categoryHeading').scrollIntoView({behavior:'smooth',block:'start'})}else{window.scrollTo({top:0,behavior:'auto'})}}
 const mealGroups={
- breakfast:['jajecznica','pajda-roksi','pasta','placki-bananowe','nalesniki-waniliowe','wykwintne-nalesniki'],
- lunch:['kaszanka','brukselka','krewetki','qurrito','placki-chips','mini-placuszki','sajgonki'],
- evening:['swojska-pajda','pasta','pajda-roksi','roladki','mini-placuszki','sajgonki','wykwintne-nalesniki','qurrito'],
- snack:['roladki','pasta','sajgonki','placki-bananowe','nalesniki-waniliowe']};
+ breakfast:['jajecznica','pajda-roksi','pasta','placki-bananowe','nalesniki-waniliowe','wykwintne-nalesniki','bulki-preclowe','szynka-wedzenie','schab-wedzenie','oponki'],
+ lunch:['kaszanka','brukselka','krewetki','qurrito','placki-chips','mini-placuszki','sajgonki','chlebek-rwany','poledwiczka-wedzenie'],
+ evening:['swojska-pajda','pasta','pajda-roksi','roladki','mini-placuszki','sajgonki','wykwintne-nalesniki','qurrito','chlebek-rwany','bulki-preclowe','salceson-domowy','slonina-wedzenie','schab-wedzenie','szynka-wedzenie','poledwiczka-wedzenie'],
+ snack:['roladki','pasta','sajgonki','placki-bananowe','nalesniki-waniliowe','babeczki-pomidorowe','kinder-ciasto','makowiec-gwiazda','oponki','bulki-preclowe']};
 const seasonGroups={
- winter:['jajecznica','pajda-roksi','kaszanka','brukselka','swojska-pajda','placki-chips','nalesniki-waniliowe','sajgonki','qurrito'],
- spring:['pajda-roksi','pasta','wykwintne-nalesniki','roladki','mini-placuszki','krewetki'],
- summer:['pasta','placki-bananowe','nalesniki-waniliowe','krewetki','roladki','qurrito','mini-placuszki'],
- autumn:['jajecznica','kaszanka','brukselka','swojska-pajda','placki-chips','placki-bananowe','sajgonki','qurrito']};
+ winter:['jajecznica','pajda-roksi','kaszanka','brukselka','swojska-pajda','placki-chips','nalesniki-waniliowe','sajgonki','qurrito','babeczki-pomidorowe','makowiec-gwiazda','oponki','chlebek-rwany','bulki-preclowe','salceson-domowy','slonina-wedzenie','schab-wedzenie','szynka-wedzenie','poledwiczka-wedzenie','kinder-ciasto'],
+ spring:['pajda-roksi','pasta','wykwintne-nalesniki','roladki','mini-placuszki','krewetki','bulki-preclowe','chlebek-rwany','kinder-ciasto','szynka-wedzenie','babeczki-pomidorowe','oponki','makowiec-gwiazda','poledwiczka-wedzenie','schab-wedzenie'],
+ summer:['pasta','placki-bananowe','nalesniki-waniliowe','krewetki','roladki','qurrito','mini-placuszki','bulki-preclowe','chlebek-rwany','kinder-ciasto','szynka-wedzenie','oponki','babeczki-pomidorowe','poledwiczka-wedzenie'],
+ autumn:['jajecznica','kaszanka','brukselka','swojska-pajda','placki-chips','placki-bananowe','sajgonki','qurrito','babeczki-pomidorowe','oponki','chlebek-rwany','bulki-preclowe','salceson-domowy','slonina-wedzenie','schab-wedzenie','szynka-wedzenie','poledwiczka-wedzenie','kinder-ciasto','makowiec-gwiazda']};
 let pickState=null;try{pickState=JSON.parse(localStorage.getItem('kuchnJA-featured-v1'))}catch{}
 function featuredChoice(date=new Date(),random=Math.random){
  const h=date.getHours(),m=date.getMonth()+1,meal=h>=5&&h<11?'breakfast':h>=11&&h<16?'lunch':h>=16&&h<22?'evening':'snack',season=m===12||m<=2?'winter':m<=5?'spring':m<=8?'summer':'autumn';

@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1003 | Partia 1: 15 przepisów
+Wersja 1005 | 26 przepisów
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,10 +27,22 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
 
-AKTUALIZACJA v1003
+AKTUALIZACJA v1005
 Wgraj całą paczkę nad poprzednią wersję. Otwórz aplikację z internetem i odczekaj chwilę, aby PWA pobrała nową wersję. Zamknij i otwórz ponownie. Nie usuwaj danych aplikacji – stare ulubione i notatki pozostają zapisane.
+
+
+ZMIANY v1005
+Dodano 11 przepisów z plansz i kadry zdjęć potraw. Zachowano istniejące przepisy, identyfikatory danych i układ strony.
+W trzech kategoriach dodano nowe potrawy, a w propozycjach dnia uwzględniono nowe przepisy.
+W przepisach na wędliny czasy i temperatury z plansz nie są traktowane jako potwierdzenie bezpieczeństwa. Wprowadzono kontrolę temperatury wewnętrznej, chłodzenie i dawkowanie peklosoli według jej producenta.
+Źródła wskazówek bezpieczeństwa: USDA FSIS (bezpieczna temperatura wewnętrzna, temperatura wędzarni i chłodzenie), FoodSafety.gov (przechowywanie), FDA Food Code Annex 6 (kontrola mieszanek peklujących).
+https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry
+https://ask.fsis.usda.gov/article/Do-you-need-a-thermometer-when-smoking-meat
+https://ask.fsis.usda.gov/article/How-long-after-smoking-meat-should-it-be-refrigerated
+https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+https://www.fda.gov/media/184685/download
