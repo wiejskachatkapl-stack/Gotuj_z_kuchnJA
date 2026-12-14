@@ -1,5 +1,5 @@
 GOTUJ Z KUCHNJA – RUSTYKALNA UCZTA
-Wersja 1009 | 92 przepisy
+Wersja 1010 | 94 przepisy
 
 URUCHOMIENIE NA KOMPUTERZE
 1. Rozpakuj cały ZIP do osobnego folderu.
@@ -27,7 +27,7 @@ index.html (ze stylami), app.js – interfejs i funkcje
 manifest.webmanifest, sw.js – PWA
 
 KATEGORIE
-Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski.
+Podział wstępny: Śniadania, Kanapki i pasty, Dania główne, Naleśniki i placki, Przekąski, Pieczywo, Ciasta i desery, Domowe wędliny, Wigilia, Wielkanoc, Sałatki, Dania z PRL-u, Sosy i dodatki, Zupy, Pierogi i kluski, Air Fryer.
 Czas i liczba porcji są wyświetlane tylko tam, gdzie podano je w grafice.
 
 Strona główna pokazuje jedną losową propozycję dopasowaną do pory dnia i pory roku. Zmienia się przy kolejnej porze posiłku. Pełne listy otwierają się w poszczególnych kategoriach.
@@ -77,3 +77,7 @@ AKTUALIZACJA v1009 (z v1008)
 Rozpakuj paczkę aktualizacji do katalogu głównego wersji v1008 i nadpisz zmienione pliki. Zachowaj wszystkie pozostałe pliki. Dodano 20 przepisów (łącznie 92), w tym 11 w kategorii Zupy oraz 5 w kategorii Pierogi i kluski. Żurek znajduje się w kategorii Wielkanoc. Klasyczne placki różnią się od wcześniejszych wariantów.
 Doprecyzowano składniki i kroki, m.in. dodanie zakwasu do zalewajki, śmietanki do pomidorowej, czosnku, pora i pozostałych składników z plansz, a także bezpieczną obróbkę mięsa i grzybów. W flaczkach z gąsek wykluczono gąskę zielonkę; można użyć hodowlanych boczniaków. W kluskach śląskich zachowano proporcje z planszy z uwagą o próbnej klusce.
 Źródła wskazówek bezpieczeństwa: https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety ; https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures ; https://www.gov.pl/web/psse-radom/bezpieczne-grzybobranie ; https://www.lasy.gov.pl/pl/informacje/publikacje/dla-nauczycieli/bezpieczne-grzybobranie-1/bezpieczne-grzybobranie.pdf ; https://www.gov.pl/web/rolnictwo/badanie-na-obecnosc-wlosni-miesa-przeznaczonego-na-uzytek-wlasny--bezplatne ; https://www.cdc.gov/mmwr/volumes/73/wr/mm7320a2.htm
+
+
+AKTUALIZACJA v1010 (z v1009)
+Rozpakuj paczkę aktualizacji do katalogu głównego wersji v1009 i nadpisz pliki. Nie usuwaj pozostałych. Dodano 2 przepisy w nowej kategorii Air Fryer (łącznie 94 przepisy, 16 kategorii): Corn Dog i pieczony łosoś. Naleśniki keto z serkiem waniliowym były już w katalogu – zachowano istniejący przepis bez zmian. Czas pieczenia i temperatura zgodne z planszami. Doprecyzowano dopiekanie w razie potrzeby.

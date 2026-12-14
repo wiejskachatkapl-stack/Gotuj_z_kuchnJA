@@ -2948,5 +2948,71 @@ window.RECIPES = [
     "serving": "Podawaj gorący, z połówkami jajek i całymi ugotowanymi ziemniakami lub pieczywem.",
     "credit": "",
     "image": "assets/photos/zurek-wielkanocny.webp"
+  },
+  {
+    "id": "corn-dog-air-fryer",
+    "title": "Corn Dog z Air Fryera",
+    "category": "Air Fryer",
+    "portion": "12 szt.",
+    "time": "Pieczenie: ok. 8 min w 200°C",
+    "difficulty": "Łatwy",
+    "description": "Chrupiące parówki w cieście kukurydziano-pszennym i panierce panko.",
+    "ingredients": [
+      "6 cienkich parówek",
+      "½ szklanki mąki kukurydzianej",
+      "½ szklanki mąki pszennej + do obtaczania",
+      "½ szklanki mleka",
+      "1 jajko",
+      "½ łyżeczki soli",
+      "½ łyżeczki przyprawy do gyrosa",
+      "Ok. 1 szklanka panierki panko",
+      "Olej lub spray olejowy",
+      "Patyczki (opcjonalnie)"
+    ],
+    "steps": [
+      "Przekrój parówki na pół i lekko obtocz w mące pszennej.",
+      "Wymieszaj obie mąki, mleko, jajko, sól i przyprawę do gyrosa. Przygotuj gęste ciasto jak na placki.",
+      "Opcjonalnie nadziej parówki na patyczki odpowiednie do Air Fryera.",
+      "Zanurz każdą połówkę w cieście, a następnie obtocz w panko.",
+      "Ułóż w koszu w jednej warstwie i lekko spryskaj olejem.",
+      "Piecz w 200°C przez ok. 8 minut. W połowie czasu obróć. W razie potrzeby dopiecz, aż ciasto będzie w pełni upieczone i parówki gorące.",
+      "Podawaj na ciepło."
+    ],
+    "tip": "Pamiętaj, że czas pieczenia zależy od modelu urządzenia i grubości panierki. W razie potrzeby piecz partiami.",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/corn-dog-air-fryer.webp"
+  },
+  {
+    "id": "pieczony-losos-air-fryer",
+    "title": "Pieczony łosoś z Air Fryera",
+    "category": "Air Fryer",
+    "portion": "4 porcje",
+    "time": "Pieczenie: 8–12 min w 190°C",
+    "difficulty": "Łatwy",
+    "description": "Aromatyczny łosoś w marynacie z oliwy, cytryny, czosnku i koperku.",
+    "ingredients": [
+      "600 g filetów z łososia",
+      "2 łyżki oliwy z oliwek",
+      "1 łyżka soku z cytryny",
+      "1 łyżeczka czosnku granulowanego",
+      "1 łyżeczka słodkiej papryki",
+      "½ łyżeczki suszonego koperku",
+      "½ łyżeczki soli",
+      "½ łyżeczki pieprzu",
+      "Cytryna i świeży koperek do podania"
+    ],
+    "steps": [
+      "Filety osusz ręcznikiem papierowym. Usuń ewentualne ości.",
+      "Wymieszaj oliwę, sok z cytryny, czosnek, paprykę, koperek, sól i pieprz.",
+      "Natrzyj łososia marynatą i odstaw do lodówki na 15 minut.",
+      "Rozgrzej Air Fryer do 190°C. Ułóż filety skórą do dołu, w jednej warstwie.",
+      "Piecz 8–12 minut, zależnie od grubości. Nie musisz obracać filetów.",
+      "Sprawdzaj od 8. minuty. Temperatura wewnętrzna ryby w najgrubszym miejscu powinna osiągnąć 63°C. W razie potrzeby piecz dłużej. Podawaj z cytryną i koperkiem."
+    ],
+    "tip": "",
+    "serving": "",
+    "credit": "",
+    "image": "assets/photos/pieczony-losos-air-fryer.webp"
   }
 ];
